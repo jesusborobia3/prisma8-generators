@@ -6,7 +6,7 @@
   "bin": { "prisma8-generators": "bin/prisma8-generators.mjs" },
   "files": ["bin", "src", "data/index.json"],
   "engines": { "node": ">=18" },
-  "scripts": { "test": "node --test test/ && python3 -m unittest discover -s tests" },
+  "scripts": { "test": "node --test test/*.test.mjs && python3 -m unittest discover -s tests" },
   "license": "MIT",
   "repository": { "type": "git", "url": "https://github.com/jesusborobia3/prisma8-generators" },
   "keywords": ["prisma", "prisma-8", "prisma-generator", "migration"]

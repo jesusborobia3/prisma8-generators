@@ -25,17 +25,17 @@ packages/prisma/schema.prisma:13  generator zod -> zod-prisma-types: partly cove
 
 ## What's in the index (27-12-2026)
 
-The 33 most downloaded generators on npm (2.6 M downloads a week together), checked by hand:
+All 60 most downloaded generators on npm (2.65 M downloads a week together), checked by hand:
 
 | Verdict | Generators | Weekly downloads |
 |---|---|---|
 | replacement: another package does the job on Prisma 8 | 6 | 0.91 M |
-| partial: something covers part of it | 8 | 0.64 M |
-| none: no Prisma 8 path found | 19 | 1.07 M |
+| partial: something covers part of it | 15 | 0.64 M |
+| none: no Prisma 8 path found | 39 | 1.10 M |
 
-Among the ones with no Prisma 8 path: `prisma-kysely`, `prisma-erd-generator`, `prisma-dbml-generator`, `prisma-markdown`, `@quramy/prisma-fabbrica`, `prisma-nestjs-graphql` and `typegraphql-prisma`. If you rely on one of these, stay on Prisma 7 for now. The `effect-prisma-generator` README says Prisma 7 keeps getting fixes until June 2028; I have not found that date on a Prisma page yet.
+Among the ones with no Prisma 8 path: `prisma-kysely`, `prisma-erd-generator`, `prisma-dbml-generator`, `prisma-markdown`, `@quramy/prisma-fabbrica`, `prisma-nestjs-graphql`, `typegraphql-prisma` and `prisma-generator-drizzle`. If you rely on one of these, stay on Prisma 7 for now: `npm install --save-dev prisma@7`, pinned, because `npm install prisma` now gives you Prisma 8. Prisma's [release status page](https://www.prisma.io/docs/orm/release-status#prisma-orm-7-is-supported-for-18-months-after-release-80) says Prisma 7 gets bug fixes and security updates until 22 June 2028. The CLI prints that line when it finds a generator with no path.
 
-The mapping lives in [`data/map.yaml`](data/map.yaml). Each replacement links to the page that backs it. Generators 34 to 60 are listed but not checked yet.
+The mapping lives in [`data/map.yaml`](data/map.yaml). Each replacement links to the page that backs it.
 
 ## Data
 

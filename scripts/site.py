@@ -55,6 +55,8 @@ def row_html(g):
         extra.append(f"<ul>{uses}</ul>")
     if g["issue"]:
         extra.append(f'<p><a href="{e(g["issue"])}">Prisma 8 issue in its repo</a></p>')
+    if g.get("source"):
+        extra.append(f'<p><a href="{e(g["source"])}">source</a></p>')
     if g["verdict"] == "unchecked":
         extra.append(f'<p>Not checked by hand yet. <a href="{REPO}/blob/main/data/map.yaml">Add it to map.yaml</a> with a source.</p>')
     providers = ", ".join(f"<code>{e(p)}</code>" for p in g["providers"])
@@ -111,6 +113,10 @@ def page(idx, events):
         f'<label><input type="checkbox" value="{v}" checked> {LABEL[v]} ({c[v]})</label>' for v in LABEL)
     recent = "".join(f"<li>{e(ev['date'])}: {e(event_title(ev))}</li>" for ev in reversed(events[-10:]))
     recent = f"<h2>Recent changes</h2><ul>{recent}</ul>" if recent else ""
+    p7d = idx.get("prisma7") or {}
+    p7 = (f'<p><strong>If a generator you need has no Prisma 8 path, stay on Prisma 7:</strong> <code>npm install --save-dev prisma@7</code> and pin it. '
+          f'<code>npm install prisma</code> now installs Prisma 8. Prisma 7 gets bug fixes and security updates until {e(p7d["until"])} '
+          f'(<a href="{e(p7d["source"])}">Prisma release status</a>).</p>') if p7d.get("until") else ""
     summary = "".join(
         f"<tr><td><span class=\"v {v}\">{LABEL[v]}</span></td><td class=\"num\">{c[v]}</td><td class=\"num\">{fmt_dl(d[v])}</td></tr>"
         for v in ("replacement", "partial", "none"))
@@ -122,6 +128,7 @@ def page(idx, events):
 <style>{CSS}</style></head><body>
 <h1>What replaces each Prisma generator on Prisma 8</h1>
 <p>Prisma 8 (stable since 8.0.1, 22 December 2026) has no <code>generator</code> blocks, so every generator in your <code>schema.prisma</code> stops running when you upgrade. This page says what to use instead for the {len(idx['generators'])} most downloaded generators on npm. Each answer links to the README, release or issue that backs it. The {checked} most downloaded are checked by hand (last check: {e(idx['checked'])}); npm data from {e(idx['date'])}.</p>
+{p7}
 <table><thead><tr><th>Verdict</th><th class="num">Generators</th><th class="num">Downloads/week</th></tr></thead><tbody>{summary}</tbody></table>
 <p>Check your own schema (it reads <code>schema.prisma</code> or <code>prisma/schema/</code> and links back here):</p>
 <pre>npx github:jesusborobia3/prisma8-generators</pre>

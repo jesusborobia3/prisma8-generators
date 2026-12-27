@@ -5,6 +5,10 @@
 #   none         no Prisma 8 path found; stay on Prisma 7
 # Every replacement links to the page that says so. Checked by hand on 2026-12-27.
 checked: "2026-12-27"
+# Official support window of Prisma 7, from Prisma's release status page.
+prisma7:
+  until: "2028-06-22"
+  source: https://www.prisma.io/docs/orm/release-status#prisma-orm-7-is-supported-for-18-months-after-release-80
 generators:
   prisma-json-types-generator:
     verdict: replacement
@@ -141,3 +145,98 @@ generators:
       - package: "@tommasomeli/prisma-generator-nestjs-dto"
         note: "Its CLI reads the Prisma 8 contract."
         source: https://github.com/tommasomeli/prisma-generator-nestjs-dto
+  # --- 34 to 60, checked 2026-12-27 (block 162). None of these repos has an issue or README line about Prisma 8
+  # unless the note says so; "none" means no package among the Prisma 8 ones in data/extensions.json does the job.
+  prisma-generator-typegraphql:
+    verdict: none
+    note: "Fork of typegraphql-prisma for Prisma 7. No Prisma 8 package emits TypeGraphQL classes."
+  nexus-prisma:
+    verdict: none
+    note: "Last release in December 2024; the repo only gets dependency bumps."
+  "@premieroctet/next-admin-generator-prisma":
+    verdict: none
+    note: "next-admin's latest fixes target Prisma 7 consumers; nothing about Prisma 8 in the repo."
+  prisma-generator-test-utils:
+    verdict: none
+    note: "Last release in June 2024."
+  "@passionfroot/prisma-generator-zero":
+    verdict: none
+    note: "Repo archived. prisma-zero, its successor, has no Prisma 8 path either."
+  "@dashild/prisma":
+    verdict: none
+    note: "Alpha, released almost daily; its README only covers the Prisma 7 generator."
+  prisma-generator-drizzle:
+    verdict: none
+    note: "Active, but for Prisma 7 only. Like drizzle-prisma-generator, nothing emits Drizzle schemas from a Prisma 8 contract."
+  prisma-generator-plantuml-erd:
+    verdict: none
+    note: "Diagram generators have no Prisma 8 path; see prisma-erd-generator #315."
+    issue: https://github.com/keonik/prisma-erd-generator/issues/315
+  prisma-appsync:
+    verdict: none
+    note: "Repo archived in November 2024."
+  "@cerebruminc/typegraphql-prisma":
+    verdict: none
+    note: "Fork of typegraphql-prisma; no Prisma 8 package emits TypeGraphQL classes."
+  prisma-json-generator:
+    verdict: partial
+    note: "`prisma contract emit` writes contract.json, a JSON description of the schema. Check whether it keeps the /// comments and annotations this generator exposes."
+  prisma-safe-delete:
+    verdict: none
+    note: "No soft-delete package for Prisma 8 yet. Prisma 8 middleware could do it by hand ($extends is not coming back)."
+    source: https://www.prisma.io/docs/orm/release-status
+  prisma-class-validator-generator:
+    verdict: partial
+    use:
+      - package: "@tommasomeli/prisma-generator-nestjs-dto"
+        note: "Reads the Prisma 8 contract and can emit class-validator DTOs. Not the same classes this generator writes."
+        source: https://github.com/tommasomeli/prisma-generator-nestjs-dto
+  prisma-generator-flavoured-ids:
+    verdict: none
+  prisma-client-types-generator:
+    verdict: partial
+    note: "`prisma contract emit` writes contract.d.ts. Check whether its types are enough for the browser before looking for a replacement."
+  prisma-types-generator:
+    verdict: partial
+    note: "Unmaintained since 2022."
+    use:
+      - package: "@tommasomeli/prisma-generator-nestjs-dto"
+        note: "NestJS DTO and entity classes from the Prisma 8 contract."
+        source: https://github.com/tommasomeli/prisma-generator-nestjs-dto
+  prisma-typescript-enum-generator:
+    verdict: partial
+    note: "`prisma contract emit` writes contract.d.ts with the schema's types. Check that your enums are there before looking further."
+  prisma-typebox-generator:
+    verdict: none
+    note: "Unmaintained since 2023. prismabox, the newer TypeBox generator, has no Prisma 8 path either."
+  prisma-vir:
+    verdict: none
+  "@quinnjr/nestjs-prisma-graphql":
+    verdict: none
+    note: "Its README says Prisma 8 is not supported because `prisma generate` is gone."
+    source: https://github.com/quinnjr/nestjs-prisma-graphql#prisma-8
+  "@pixeldrive/prisma-zod-generator":
+    verdict: partial
+    use:
+      - package: prisma-extension-autozod
+        note: "Insert and update schemas from contract.json, Postgres only."
+        source: https://github.com/abzr0o/prisma-extension-autozod
+  prisma-trpc-generator:
+    verdict: none
+  prisma-openapi:
+    verdict: none
+  "@ahmafi/zod-prisma":
+    verdict: partial
+    note: "Fork of zod-prisma, unmaintained since 2024."
+    use:
+      - package: prisma-extension-autozod
+        note: "Insert and update schemas from contract.json, Postgres only."
+        source: https://github.com/abzr0o/prisma-extension-autozod
+  prisma-trpc-shield-generator:
+    verdict: none
+    note: "Its npm description says it is for Prisma 7."
+  "@electric-sql/prisma-generator":
+    verdict: none
+    note: "Last release in May 2024, for the old ElectricSQL client."
+  "@genseki/prisma-generator":
+    verdict: none

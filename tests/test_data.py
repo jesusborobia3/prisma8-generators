@@ -73,3 +73,31 @@ class MapAndIndex(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Piece3(unittest.TestCase):
+    """Map covers every generator in the index; Prisma 7 support date is sourced."""
+
+    def setUp(self):
+        self.mp = yaml.safe_load((ROOT / "data" / "map.yaml").read_text())
+        self.idx = json.loads((ROOT / "data" / "index.json").read_text())
+
+    def test_no_unchecked_in_index(self):
+        self.assertEqual(self.idx["counts"]["unchecked"], 0)
+        self.assertEqual([g["name"] for g in self.idx["generators"] if g["verdict"] == "unchecked"], [])
+
+    def test_prisma7_window(self):
+        p7 = self.idx["prisma7"]
+        self.assertEqual(p7["until"], "2028-06-22")
+        self.assertTrue(p7["source"].startswith("https://www.prisma.io/docs/orm/release-status"))
+
+    def test_bad_prisma7_and_source_rejected(self):
+        errs = validate_map({"generators": {"a": {"verdict": "none", "source": "http://x"}},
+                             "prisma7": {"until": "", "source": "https://example.com"}})
+        self.assertTrue(any("source must be" in x for x in errs))
+        self.assertTrue(any(x.startswith("prisma7:") for x in errs))
+
+    def test_entry_source_reaches_index(self):
+        row = next(g for g in self.idx["generators"] if g["name"] == "@quinnjr/nestjs-prisma-graphql")
+        self.assertEqual(row["verdict"], "none")
+        self.assertIn("quinnjr/nestjs-prisma-graphql", row["source"])

@@ -94,6 +94,7 @@ export function report(files, index, deps = []) {
         use: row ? row.use : [],
         note: row ? row.note : '',
         issue: row ? row.issue : '',
+        source: row ? row.source || '' : '',
         ambiguous,
         url: SITE + '#' + anchor(row ? row.name : key),
       });
@@ -118,12 +119,16 @@ export function formatText(items, index) {
     for (const u of it.use) lines.push(`    use ${u.package}${u.version ? '@' + u.version : ''}: ${u.note}`);
     if (it.note) lines.push(`    ${it.note}`);
     if (it.issue) lines.push(`    tracking issue: ${it.issue}`);
+    if (it.source) lines.push(`    source: ${it.source}`);
     if (it.ambiguous) lines.push(`    (provider shared by ${it.ambiguous.join(', ')}; showing the first)`);
     lines.push(`    ${it.url}`);
   }
   const blocking = items.filter((i) => i.verdict === 'none').length;
   lines.push('');
   lines.push(`${items.length} generator(s); ${blocking} with no Prisma 8 path. Index from ${index.date}, map checked ${index.checked}.`);
+  if (blocking && index.prisma7 && index.prisma7.until) {
+    lines.push(`Stay on Prisma 7 for now: npm install --save-dev prisma@7 (fixes until ${index.prisma7.until}, ${index.prisma7.source}).`);
+  }
   return lines.join('\n') + '\n';
 }
 

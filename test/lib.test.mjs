@@ -82,3 +82,15 @@ test('CLI: text, json and --strict', () => {
     fs.rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('text report tells you to stay on Prisma 7 when something has no path', async () => {
+  const { formatText } = await import('../src/lib.mjs');
+  const index = { date: 'd', checked: 'c', prisma7: { until: '2028-06-22', source: 'https://www.prisma.io/docs/orm/release-status' } };
+  const none = [{ file: 's', line: 1, generator: 'g', package: 'p', verdict: 'none', use: [], note: '', issue: '', source: 'https://x', url: 'u' }];
+  const out = formatText(none, index);
+  assert.match(out, /prisma@7/);
+  assert.match(out, /2028-06-22/);
+  assert.match(out, /source: https:\/\/x/);
+  const ok = formatText([{ ...none[0], verdict: 'replacement', source: '' }], index);
+  assert.doesNotMatch(ok, /prisma@7/);
+});

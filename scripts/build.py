@@ -38,6 +38,11 @@ def validate_map(mp, known_ext=()):
                 errs.append(f"{name}: {u.get('package')} is not in extensions.json")
         if e.get("issue") and not str(e["issue"]).startswith("https://github.com/"):
             errs.append(f"{name}: issue must be a GitHub URL")
+        if e.get("source") and not str(e["source"]).startswith("https://"):
+            errs.append(f"{name}: source must be an https URL")
+    p7 = mp.get("prisma7")
+    if p7 is not None and not (str(p7.get("until", ""))[:2] == "20" and str(p7.get("source", "")).startswith("https://www.prisma.io/")):
+        errs.append("prisma7: needs `until` (YYYY-MM-DD) and a prisma.io `source`")
     return errs
 
 
@@ -62,6 +67,7 @@ def build(gens, exts, mp, top=TOP):
             "verdict": e.get("verdict", "unchecked"),
             "note": e.get("note", ""),
             "issue": e.get("issue", ""),
+            "source": e.get("source", ""),
             "use": uses,
             "issues_prisma8": g.get("issues_prisma8_urls", []),
         })
@@ -76,6 +82,7 @@ def build(gens, exts, mp, top=TOP):
     return {
         "date": gens["date"],
         "checked": mp.get("checked"),
+        "prisma7": mp.get("prisma7") or {},
         "counts": counts,
         "downloads": dl,
         "generators": rows,

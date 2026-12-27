@@ -111,6 +111,13 @@ const LABEL = {
   unknown: 'not in the index',
 };
 
+function prisma7Advice(items, index) {
+  if (items.some((i) => i.verdict === 'none') && index.prisma7 && index.prisma7.until) {
+    return `Stay on Prisma 7 for now: npm install --save-dev prisma@7 (fixes until ${index.prisma7.until}, ${index.prisma7.source}).`;
+  }
+  return '';
+}
+
 export function formatText(items, index) {
   if (!items.length) return 'No third-party generators found. Nothing to replace for Prisma 8.\n';
   const lines = [];
@@ -126,9 +133,8 @@ export function formatText(items, index) {
   const blocking = items.filter((i) => i.verdict === 'none').length;
   lines.push('');
   lines.push(`${items.length} generator(s); ${blocking} with no Prisma 8 path. Index from ${index.date}, map checked ${index.checked}.`);
-  if (blocking && index.prisma7 && index.prisma7.until) {
-    lines.push(`Stay on Prisma 7 for now: npm install --save-dev prisma@7 (fixes until ${index.prisma7.until}, ${index.prisma7.source}).`);
-  }
+  const advice = prisma7Advice(items, index);
+  if (advice) lines.push(advice);
   return lines.join('\n') + '\n';
 }
 
@@ -138,6 +144,9 @@ export function formatMarkdown(items, index) {
     const use = it.use.map((u) => `\`${u.package}\``).join(', ') || '—';
     return `| \`${it.generator}\` | [\`${it.package}\`](${it.url}) | ${LABEL[it.verdict]} | ${use} |`;
   });
-  return ['| Generator | Package | Prisma 8 | Use instead |', '|---|---|---|---|', ...rows, '',
-    `Index from ${index.date}, map checked ${index.checked}.`, ''].join('\n');
+  const lines = ['| Generator | Package | Prisma 8 | Use instead |', '|---|---|---|---|', ...rows, '',
+    `Index from ${index.date}, map checked ${index.checked}.`];
+  const advice = prisma7Advice(items, index);
+  if (advice) lines.push('', advice);
+  return lines.join('\n') + '\n';
 }

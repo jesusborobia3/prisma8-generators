@@ -67,7 +67,7 @@ if (!files.length) {
 const parsed = files.map((f) => ({ file: path.relative(process.cwd(), f) || f, generators: parseGenerators(fs.readFileSync(f, 'utf8')) }));
 const items = report(parsed, index, installedDeps(target));
 const fmt = val('--format', 'text');
-if (fmt === 'json') process.stdout.write(JSON.stringify(items, null, 2) + '\n');
+if (fmt === 'json') process.stdout.write(JSON.stringify({ items, prisma7: index.prisma7 }, null, 2) + '\n');
 else if (fmt === 'markdown') process.stdout.write(formatMarkdown(items, index));
 else process.stdout.write(formatText(items, index));
 if (opt('--strict') && items.some((i) => i.verdict === 'none')) process.exit(1);

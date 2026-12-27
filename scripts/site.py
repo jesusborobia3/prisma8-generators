@@ -43,9 +43,11 @@ def fmt_dl(n):
 
 def row_html(g):
     a = anchor(g["name"])
+    rc_badge = ' <span class="v rc">rc build</span>'
     uses = "".join(
         f'<li><a href="https://www.npmjs.com/package/{e(u["package"])}"><code>{e(u["package"])}</code></a>'
-        f'{" " + e(u["version"]) if u.get("version") else ""}: {e(u.get("note"))} '
+        f'{" " + e(u["version"]) if u.get("version") else ""}'
+        f'{rc_badge if "-rc." in (u.get("version") or "") else ""}: {e(u.get("note"))} '
         f'<a href="{e(u["source"])}">source</a></li>'
         for u in g["use"])
     extra = []
@@ -83,7 +85,7 @@ table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #ddd;pad
 td ul{margin:.3rem 0;padding-left:1.1rem}td p{margin:.3rem 0}
 .num{text-align:right;white-space:nowrap}.sub{color:#555;font-size:.88em}
 .v{display:inline-block;padding:0 .45rem;border-radius:4px;font-weight:600;font-size:.9em}
-.replacement{background:#d7f5dd}.partial{background:#fff1c2}.none{background:#ffd8d8}.unchecked{background:#e8e8e8}
+.replacement{background:#d7f5dd}.partial,.rc{background:#fff1c2}.none{background:#ffd8d8}.unchecked{background:#e8e8e8}
 .anc{color:#999;text-decoration:none}tr:target{background:#fffbe0}
 .bar{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.bar input{flex:1 1 14rem;padding:.4rem;font-size:1rem}
 .bar label{white-space:nowrap}pre{background:#f4f4f4;padding:.6rem;overflow-x:auto}

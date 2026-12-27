@@ -1,0 +1,771 @@
+{
+ "date": "2026-12-27",
+ "packages": [
+  {
+   "name": "@alchemy.run/prisma",
+   "version": "2.0.0-beta.88",
+   "published": "2026-12-03",
+   "description": "Prisma Postgres, Compute and ORM for Alchemy.",
+   "repository": "https://github.com/alchemy-run/alchemy",
+   "deps": [
+    "@distilled.cloud/aws",
+    "@distilled.cloud/core",
+    "@distilled.cloud/prisma",
+    "@prisma/dev",
+    "rolldown"
+   ],
+   "peers": {
+    "ws": "^8.21.0",
+    "effect": "~4.2.0",
+    "prisma": "^8.0.0-rc.15",
+    "alchemy": "2.0.0-beta.88",
+    "@vercel/nft": "^1.10.2",
+    "@effect/platform-bun": "~4.2.0",
+    "@prisma/orm-postgres": "^8.0.0-rc.11",
+    "@effect/platform-node": "~4.2.0"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 58367
+  },
+  {
+   "name": "@prisma/orm-extension-pgvector",
+   "version": "8.0.1",
+   "published": "2026-12-22",
+   "description": "pgvector embedding columns, distance operators, and indexes for Prisma 8",
+   "repository": "https://github.com/prisma/orm",
+   "deps": [
+    "@standard-schema/spec",
+    "arktype"
+   ],
+   "peers": {
+    "typescript": ">=5.9",
+    "@prisma/orm-framework": "^8.0.1",
+    "@prisma/orm-family-sql": "^8.0.1",
+    "@prisma/orm-target-postgres": "^8.0.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 23462
+  },
+  {
+   "name": "effect-prisma-generator",
+   "version": "1.0.0",
+   "published": "2026-12-26",
+   "description": "Effect services for Prisma ORM 8: queries, transactions and typed errors",
+   "repository": "https://github.com/m9tdev/effect-prisma-generator",
+   "deps": [],
+   "peers": {
+    "effect": "^4.0.0",
+    "@prisma/orm-postgres": "^8.0.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 19400
+  },
+  {
+   "name": "@prisma/orm-extension-postgis",
+   "version": "8.0.1",
+   "published": "2026-12-22",
+   "description": "PostGIS geometry types, operators, and indexes for Prisma 8",
+   "repository": "https://github.com/prisma/orm",
+   "deps": [
+    "@standard-schema/spec",
+    "arktype"
+   ],
+   "peers": {
+    "typescript": ">=5.9",
+    "@prisma/orm-framework": "^8.0.1",
+    "@prisma/orm-family-sql": "^8.0.1",
+    "@prisma/orm-target-postgres": "^8.0.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 17287
+  },
+  {
+   "name": "@prisma/orm-extension-supabase",
+   "version": "8.0.1-ea.0",
+   "published": "2026-12-22",
+   "description": "Supabase auth schema, RLS policies, and request-scoped roles for Prisma 8",
+   "repository": "https://github.com/prisma/orm",
+   "deps": [
+    "@standard-schema/spec",
+    "@types/node",
+    "arktype",
+    "jose"
+   ],
+   "peers": {
+    "pg": "^8.22.0",
+    "@types/pg": "^8.20.0",
+    "typescript": ">=5.9",
+    "@prisma/orm-postgres": "^8.0.1",
+    "@prisma/orm-framework": "^8.0.1",
+    "@prisma/orm-toolchain": "^8.0.1",
+    "@prisma/orm-family-sql": "^8.0.1",
+    "@prisma/orm-target-postgres": "^8.0.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 15612
+  },
+  {
+   "name": "@prisma/orm-extension-arktype-json",
+   "version": "8.0.1",
+   "published": "2026-12-22",
+   "description": "Arktype-validated JSON columns for Prisma 8",
+   "repository": "https://github.com/prisma/orm",
+   "deps": [
+    "@standard-schema/spec",
+    "arktype"
+   ],
+   "peers": {
+    "typescript": ">=5.9",
+    "@prisma/orm-framework": "^8.0.1",
+    "@prisma/orm-family-sql": "^8.0.1",
+    "@prisma/orm-target-postgres": "^8.0.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 15158
+  },
+  {
+   "name": "@prisma/orm-extension-middleware-cache",
+   "version": "8.0.1",
+   "published": "2026-12-22",
+   "description": "Family-agnostic caching middleware for Prisma 8 runtimes",
+   "repository": "https://github.com/prisma/orm",
+   "deps": [],
+   "peers": {
+    "typescript": ">=5.9",
+    "@prisma/orm-framework": "^8.0.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 14616
+  },
+  {
+   "name": "@prisma/orm-extension-paradedb",
+   "version": "8.0.0-rc.29",
+   "published": "2026-12-18",
+   "description": "ParadeDB BM25 full-text search indexes and operators for Prisma 8",
+   "repository": "https://github.com/prisma/orm-extension-paradedb",
+   "deps": [
+    "arktype"
+   ],
+   "peers": {
+    "typescript": ">=5.9",
+    "@prisma/orm-framework": "8.0.0-rc.29",
+    "@prisma/orm-toolchain": "8.0.0-rc.29",
+    "@prisma/orm-family-sql": "8.0.0-rc.29"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 1252
+  },
+  {
+   "name": "prisma-orm-extension-typed-json",
+   "version": "8.0.0-rc.5",
+   "published": "2026-08-22",
+   "description": "Typed JSON and typed text columns for Prisma 8 with no validator dependency. The prisma-json-types-generator idea, as a Prisma 8 extension.",
+   "repository": "https://github.com/omar-dulaimi/prisma-orm-extension-typed-json",
+   "deps": [
+    "@prisma/orm-family-sql",
+    "@prisma/orm-framework",
+    "@standard-schema/spec"
+   ],
+   "peers": {
+    "@prisma/orm-target-postgres": "8.0.0-rc.5",
+    "typescript": ">=5.9"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 1250
+  },
+  {
+   "name": "@imqueue/pg-prisma",
+   "version": "3.3.0",
+   "published": "2026-11-24",
+   "description": "Prisma Next (8.x) / Postgres toolkit for Node.js & TypeScript microservices \u2014 query middlewares (soft-delete, authorship, audit, access-scope) derived from the emitted contract, row archiving and chan",
+   "repository": "https://github.com/imqueue/pg-prisma",
+   "deps": [
+    "pg"
+   ],
+   "peers": {
+    "@prisma/orm-postgres": ">=8.0.0-rc.12"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 898
+  },
+  {
+   "name": "prisma-orm-extension-zod",
+   "version": "0.4.4",
+   "published": "2026-12-23",
+   "description": "Zod schemas for Prisma 8.",
+   "repository": "https://github.com/ryangarber/prisma-orm-extension-zod",
+   "deps": [
+    "ponyfill-temporal",
+    "zod"
+   ],
+   "peers": {
+    "@prisma/orm-framework": "^8.0.1",
+    "@prisma/orm-family-sql": "^8.0.1",
+    "@prisma/orm-target-postgres": "^8.0.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 853
+  },
+  {
+   "name": "better-auth-prisma-orm",
+   "version": "0.2.7",
+   "published": "2026-12-24",
+   "description": "Typed Better Auth fields for Prisma 8.",
+   "repository": "https://github.com/ryangarber/better-auth-prisma-orm",
+   "deps": [
+    "temporal-polyfill"
+   ],
+   "peers": {
+    "@better-auth/core": "^1.4.19",
+    "@prisma/orm-postgres": "^8.0.1",
+    "@prisma/orm-framework": "^8.0.1",
+    "@prisma/orm-family-sql": "^8.0.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 821
+  },
+  {
+   "name": "better-auth-adapter-prisma8",
+   "version": "0.8.0",
+   "published": "2026-12-24",
+   "description": "Better Auth database adapter for Prisma 8 (Prisma Next, contract-first) \u2014 built from scratch against the db.orm runtime, not a port of the classic Prisma Client adapter.",
+   "repository": "https://github.com/lamberto15/better-auth-adapter-prisma8",
+   "deps": [
+    "@babel/parser",
+    "@js-temporal/polyfill"
+   ],
+   "peers": {
+    "typescript": "^6.0.0 || ^7.0.0",
+    "@better-auth/core": "^1.7.2",
+    "@prisma/orm-mongo": "^8.0.1-ea.0",
+    "@prisma/orm-mysql": "^8.0.1-ea.0",
+    "@prisma/orm-sqlite": "^8.0.1-ea.0",
+    "@prisma/orm-mariadb": "^8.0.1-ea.0",
+    "@prisma/orm-postgres": "^8.0.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 784
+  },
+  {
+   "name": "@sunxjs/prisma",
+   "version": "0.0.4",
+   "published": "2026-12-24",
+   "description": "Prisma 8 integration for @sunxjs/core and Bun: registers @prisma/orm-postgres and @prisma/orm-sqlite runtimes, propagates AsyncLocalStorage transactions via @Transactional() and PrismaTransactionHost,",
+   "repository": "https://github.com/yibird/sunx",
+   "deps": [
+    "@sunxjs/core"
+   ],
+   "peers": {
+    "@sunxjs/sql": "0.0.4",
+    "@prisma/orm-sqlite": ">=8.0.0-rc.1",
+    "@prisma/orm-postgres": ">=8.0.0-rc.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 772
+  },
+  {
+   "name": "prisma-orm-extension-opentelemetry",
+   "version": "3.1.0",
+   "published": "2026-12-23",
+   "description": "Production-ready OpenTelemetry tracing middleware for Prisma 8 built on CrossFamilyMiddleware SPI and ADR 271 activity lifecycle",
+   "repository": "https://github.com/Ritwikcp-ctrl/prisma-OpenTel-middleware",
+   "deps": [],
+   "peers": {
+    "@opentelemetry/api": "^1.9.0",
+    "@prisma/orm-framework": "^8.0.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 477
+  },
+  {
+   "name": "prisma-orm-extension-sentry",
+   "version": "3.1.0",
+   "published": "2026-12-23",
+   "description": "Sentry middleware for Prisma ORM 8. Maps Prisma activity trees to Sentry span trees with filtering and custom attributes.",
+   "repository": "https://github.com/Ritwikcp-ctrl/sentry-prisma-middleware",
+   "deps": [],
+   "peers": {
+    "@sentry/node": "^11.8.0",
+    "@prisma/orm-framework": "^8.0.1",
+    "@prisma/orm-family-sql": "^8.0.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 376
+  },
+  {
+   "name": "@ohos-npm-ports/prisma",
+   "version": "8.0.0-rc.45-1",
+   "published": "2026-12-21",
+   "description": "The Prisma CLI: one binary for the ORM, Composer, and the Prisma Developer Platform.",
+   "repository": "https://github.com/ohos-node/ohos-npm-ports",
+   "deps": [
+    "@manypkg/tools",
+    "@prisma/cli-engine",
+    "@prisma/composer",
+    "@prisma/composer-cli",
+    "@prisma/composer-prisma-cloud",
+    "@prisma/compute-sdk",
+    "@prisma/management-api-sdk",
+    "@prisma/orm-family-sql",
+    "@prisma/orm-framework",
+    "@prisma/orm-postgres",
+    "@prisma/orm-target-postgres",
+    "@prisma/orm-toolchain",
+    "@vercel/detect-agent",
+    "better-result",
+    "cross-spawn",
+    "dotenv",
+    "execa",
+    "mysql2",
+    "open",
+    "postgres"
+   ],
+   "peers": {},
+   "deprecated": false,
+   "bin": true,
+   "kind": "prisma8",
+   "weekly_downloads": 322
+  },
+  {
+   "name": "@pothos/plugin-prisma-next",
+   "version": "0.2.0",
+   "published": "2026-12-24",
+   "description": "Pothos integration for the Prisma ORM 8 SQL collection client",
+   "repository": "https://github.com/hayes/pothos",
+   "deps": [
+    "@pothos/selection-mapper"
+   ],
+   "peers": {
+    "graphql": "^16.10.0 || ^17.0.0",
+    "@pothos/core": "*",
+    "@prisma/orm-framework": "^8.0.1",
+    "@prisma/orm-family-sql": "^8.0.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 320
+  },
+  {
+   "name": "prisma-ltree",
+   "version": "0.10.0",
+   "published": "2026-12-21",
+   "description": "Prisma 8 extension pack for PostgreSQL's ltree hierarchical tree data type.",
+   "repository": "https://github.com/slovakian/prisma-ltree",
+   "deps": [
+    "@standard-schema/spec",
+    "arktype",
+    "temporal-spec"
+   ],
+   "peers": {
+    "typescript": ">=5.9",
+    "@prisma/orm-postgres": "8.0.0-rc.29",
+    "@prisma/orm-framework": "8.0.0-rc.29",
+    "@prisma/orm-toolchain": "8.0.0-rc.29",
+    "@prisma/orm-family-sql": "8.0.0-rc.29",
+    "@prisma/orm-target-postgres": "8.0.0-rc.29"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 285
+  },
+  {
+   "name": "@cipherstash/stack-prisma",
+   "version": "1.3.0",
+   "published": "2026-12-21",
+   "description": "CipherStash extension for Prisma ORM 8: searchable application-layer field-level encryption for Postgres (EQL v3), with domain-typed encrypted columns, the eql* query operators, bulk encrypt/decrypt m",
+   "repository": "https://github.com/cipherstash/stack",
+   "deps": [
+    "@cipherstash/eql",
+    "@cipherstash/stack",
+    "arktype"
+   ],
+   "peers": {
+    "@prisma/orm-framework": ">=8.0.0-rc.28 <9",
+    "@prisma/orm-toolchain": ">=8.0.0-rc.28 <9",
+    "@prisma/orm-family-sql": ">=8.0.0-rc.28 <9",
+    "@prisma/orm-target-postgres": ">=8.0.0-rc.28 <9"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 255
+  },
+  {
+   "name": "@tommasomeli/prisma-generator-nestjs-dto",
+   "version": "0.4.0",
+   "published": "2026-12-22",
+   "description": "A pluggable Prisma generator (Prisma 5-7 and Prisma ORM 8 contracts) that produces NestJS DTOs (Create/Update/Entity) with Swagger metadata and class-validator decorators, or framework-free Zod 4 sche",
+   "repository": "https://github.com/tommasomeli/prisma-generator-nestjs-dto",
+   "deps": [
+    "chalk",
+    "jiti"
+   ],
+   "peers": {
+    "zod": "^4.1.0",
+    "prettier": ">=3",
+    "@prisma/orm-framework": ">=8.0.0-rc.18",
+    "@prisma/generator-helper": ">=5"
+   },
+   "deprecated": false,
+   "bin": true,
+   "kind": "prisma8",
+   "weekly_downloads": 253
+  },
+  {
+   "name": "@modelhub-solutions/prisma-orm-multitenancy",
+   "version": "0.1.2",
+   "published": "2026-12-23",
+   "description": "Claim-based multi-tenancy for Prisma ORM 8: middleware that scopes reads and writes on the models you list to the signed-in user's tenant.",
+   "repository": "https://github.com/modelhub-solutions/multitenancy-js",
+   "deps": [
+    "@prisma/orm-postgres"
+   ],
+   "peers": {
+    "@prisma/orm-postgres": "^8.0.1",
+    "@modelhub-solutions/multitenancy": "^0.1.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 229
+  },
+  {
+   "name": "prisma-orm-extension-audit",
+   "version": "3.2.0",
+   "published": "2026-12-23",
+   "description": "Statement-level audit logging middleware for Prisma ORM 8.",
+   "repository": "https://github.com/Ritwikcp-ctrl/prisma8-audit-middleware",
+   "deps": [],
+   "peers": {
+    "@prisma/orm-postgres": "^8.0.1"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 222
+  },
+  {
+   "name": "@btravstack/prisma",
+   "version": "0.64.1",
+   "published": "2026-12-09",
+   "description": "The Prisma starter for @btravstack/core: DATABASE_URL through Config, the Postgres driver adapter, and a client whose pool is the application scope's",
+   "repository": "https://github.com/btravstack/btravstack",
+   "deps": [],
+   "peers": {
+    "unthrown": "^5.0.0",
+    "@btravstack/di": "^0.64.1",
+    "@btravstack/core": "^0.64.1",
+    "@btravstack/config": "^0.64.1",
+    "@prisma/orm-postgres": "^8.0.0-rc.11"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 205
+  },
+  {
+   "name": "@prisma-idb/sync-server-sql",
+   "version": "0.11.0",
+   "published": "2026-11-21",
+   "description": "Prisma 8 IDB \u2014 SQL execution adapter for sync-server (ownership checks + push/pull against a Prisma 8 SQL ORM client)",
+   "repository": "https://github.com/prisma-idb/prisma-idb",
+   "deps": [
+    "@prisma-idb/sync-extension-idb",
+    "@prisma-idb/sync-server",
+    "@prisma-idb/target-idb",
+    "@prisma/orm-framework"
+   ],
+   "peers": {
+    "@prisma/orm-postgres": "8.0.0-rc.18"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 130
+  },
+  {
+   "name": "@prisma-idb/driver-idb",
+   "version": "0.17.0",
+   "published": "2026-11-21",
+   "description": "Prisma 8 IDB family \u2014 driver (wraps window.indexedDB for the execution stack)",
+   "repository": "https://github.com/prisma-idb/prisma-idb",
+   "deps": [
+    "@prisma/orm-framework"
+   ],
+   "peers": {},
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 112
+  },
+  {
+   "name": "@prisma-idb/sync-extension-idb",
+   "version": "0.13.0",
+   "published": "2026-11-21",
+   "description": "Prisma 8 IDB \u2014 outbox sync extension (ORM wrapper, SyncWorker, push/pull client logic)",
+   "repository": "https://github.com/prisma-idb/prisma-idb",
+   "deps": [
+    "@prisma-idb/adapter-idb",
+    "@prisma-idb/client-idb",
+    "@prisma-idb/driver-idb",
+    "@prisma-idb/family-idb",
+    "@prisma-idb/runtime-idb",
+    "@prisma-idb/target-idb",
+    "@prisma/orm-framework",
+    "@prisma/orm-toolchain",
+    "zod"
+   ],
+   "peers": {},
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 108
+  },
+  {
+   "name": "@prisma-idb/target-idb",
+   "version": "0.17.0",
+   "published": "2026-11-21",
+   "description": "Prisma 8 IDB family \u2014 target pack (identity, migration runner, DDL op factories)",
+   "repository": "https://github.com/prisma-idb/prisma-idb",
+   "deps": [
+    "@prisma/orm-framework",
+    "@prisma/orm-toolchain",
+    "arktype",
+    "pathe"
+   ],
+   "peers": {},
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 87
+  },
+  {
+   "name": "@prisma-idb/adapter-idb",
+   "version": "0.17.0",
+   "published": "2026-11-21",
+   "description": "Prisma 8 IDB family \u2014 adapter (lowers query AST to opaque IDB plan body)",
+   "repository": "https://github.com/prisma-idb/prisma-idb",
+   "deps": [
+    "@prisma-idb/driver-idb",
+    "@prisma-idb/target-idb",
+    "@prisma/orm-framework"
+   ],
+   "peers": {},
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 78
+  },
+  {
+   "name": "@prisma-idb/client-idb",
+   "version": "0.17.0",
+   "published": "2026-11-21",
+   "description": "Prisma 8 IDB family \u2014 ORM client (idbOrm typed query builder)",
+   "repository": "https://github.com/prisma-idb/prisma-idb",
+   "deps": [
+    "@prisma-idb/adapter-idb",
+    "@prisma-idb/driver-idb",
+    "@prisma-idb/runtime-idb",
+    "@prisma-idb/target-idb",
+    "@prisma/client-runtime-utils",
+    "@prisma/orm-framework"
+   ],
+   "peers": {},
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 74
+  },
+  {
+   "name": "@prisma-idb/sync-server",
+   "version": "0.9.2",
+   "published": "2026-11-21",
+   "description": "Prisma 8 IDB \u2014 sync ownership DAG (server-side push authorization + pull scoping, ADR 014)",
+   "repository": "https://github.com/prisma-idb/prisma-idb",
+   "deps": [
+    "@prisma-idb/family-idb",
+    "@prisma-idb/target-idb",
+    "@prisma/orm-family-sql",
+    "@prisma/orm-framework",
+    "@prisma/orm-postgres"
+   ],
+   "peers": {},
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 66
+  },
+  {
+   "name": "@prisma-idb/runtime-idb",
+   "version": "0.17.0",
+   "published": "2026-11-21",
+   "description": "Prisma 8 IDB family \u2014 runtime (RuntimeCore subclass that wires adapter + driver)",
+   "repository": "https://github.com/prisma-idb/prisma-idb",
+   "deps": [
+    "@prisma-idb/adapter-idb",
+    "@prisma-idb/driver-idb",
+    "@prisma/orm-framework"
+   ],
+   "peers": {},
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 55
+  },
+  {
+   "name": "prisma-orm-extension-citext",
+   "version": "0.2.0",
+   "published": "2026-10-14",
+   "description": "Case-insensitive text (PostgreSQL citext) columns for Prisma 8.",
+   "repository": "https://github.com/mylescarrick/prisma-orm-extension-citext",
+   "deps": [
+    "@prisma/orm-family-sql",
+    "@prisma/orm-framework",
+    "@prisma/orm-toolchain",
+    "@standard-schema/spec"
+   ],
+   "peers": {
+    "typescript": ">=5.9",
+    "@prisma/orm-target-postgres": "8.0.0-rc.17"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 54
+  },
+  {
+   "name": "@prisma-idb/family-idb",
+   "version": "0.17.0",
+   "published": "2026-11-21",
+   "description": "Prisma 8 IDB family \u2014 control-plane descriptor and family instance (CLI/config integration)",
+   "repository": "https://github.com/prisma-idb/prisma-idb",
+   "deps": [
+    "@prisma-idb/target-idb",
+    "@prisma/cli-engine",
+    "@prisma/orm-framework",
+    "@prisma/orm-toolchain",
+    "fake-indexeddb",
+    "pathe"
+   ],
+   "peers": {},
+   "deprecated": false,
+   "bin": true,
+   "kind": "prisma8",
+   "weekly_downloads": 53
+  },
+  {
+   "name": "prisma-extension-autozod",
+   "version": "1.1.0",
+   "published": "2026-11-06",
+   "description": "Contract-aware compile-time linting and runtime Zod validation for Prisma ORM 8 (@prisma/orm-postgres)",
+   "repository": "https://github.com/abzr0o/prisma-extension-autozod",
+   "deps": [],
+   "peers": {
+    "zod": ">=4.0.0",
+    "@prisma/orm-postgres": ">=8.0.0-rc.0 <9.0.0"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 34
+  },
+  {
+   "name": "prisma-ydb",
+   "version": "0.1.0-rc.9",
+   "published": "2026-10-28",
+   "description": "Native YDB driver, Prisma ORM 8 target and migrations",
+   "repository": "https://github.com/knaus94/prisma-ydb",
+   "deps": [
+    "@bufbuild/protobuf",
+    "@prisma/cli-engine",
+    "@prisma/management-api-sdk",
+    "@prisma/orm-family-sql",
+    "@prisma/orm-framework",
+    "@prisma/orm-toolchain",
+    "@ydbjs/api",
+    "@ydbjs/auth",
+    "@ydbjs/core",
+    "@ydbjs/error",
+    "@ydbjs/topic",
+    "@ydbjs/value",
+    "tslib"
+   ],
+   "peers": {},
+   "deprecated": false,
+   "bin": true,
+   "kind": "prisma8",
+   "weekly_downloads": 22
+  },
+  {
+   "name": "prisma-orm-sentry",
+   "version": "1.0.0",
+   "published": "2026-12-05",
+   "description": "Sentry middleware for Prisma ORM 8. Maps Prisma activity trees to Sentry span trees with filtering and custom attributes.",
+   "repository": "https://github.com/Ritwikcp-ctrl/sentry-prisma-middleware",
+   "deps": [],
+   "peers": {
+    "@sentry/node": "^11.8.0",
+    "@prisma/orm-family-sql": "^8.0.0-rc.19"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 19
+  },
+  {
+   "name": "prisma-orm-extension-zod-json",
+   "version": "8.0.0-rc.5",
+   "published": "2026-08-22",
+   "description": "Typed JSON columns for Prisma, described and enforced by zod. Implements the zod/json@1 codec.",
+   "repository": "https://github.com/omar-dulaimi/prisma-orm-extension-zod-json",
+   "deps": [
+    "@prisma/orm-family-sql",
+    "@prisma/orm-framework",
+    "@standard-schema/spec",
+    "zod"
+   ],
+   "peers": {
+    "@prisma/orm-target-postgres": "8.0.0-rc.5",
+    "typescript": ">=5.9"
+   },
+   "deprecated": false,
+   "bin": false,
+   "kind": "prisma8",
+   "weekly_downloads": 15
+  }
+ ]
+}

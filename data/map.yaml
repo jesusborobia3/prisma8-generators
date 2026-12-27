@@ -1,0 +1,143 @@
+# What replaces each Prisma 7 generator on Prisma 8 (which has no `generator` blocks).
+# verdict:
+#   replacement  another package does the same job on Prisma 8
+#   partial      something covers part of it; read the note
+#   none         no Prisma 8 path found; stay on Prisma 7
+# Every replacement links to the page that says so. Checked by hand on 2026-12-27.
+checked: "2026-12-27"
+generators:
+  prisma-json-types-generator:
+    verdict: replacement
+    use:
+      - package: prisma-orm-extension-typed-json
+        note: "Its README says it does what prisma-json-types-generator did for Prisma 4-7. Latest is 8.0.0-rc.5 with a peer pinned to @prisma/orm-target-postgres 8.0.0-rc.5."
+        source: https://github.com/omar-dulaimi/prisma-orm-extension-typed-json
+      - package: "@prisma/orm-extension-arktype-json"
+        note: "Official. Typed jsonb validated with Arktype."
+        source: https://www.npmjs.com/package/@prisma/orm-extension-arktype-json
+      - package: prisma-orm-extension-zod
+        note: "Typed jsonb validated with Zod 4, Postgres only."
+        source: https://github.com/ryangarber/prisma-orm-extension-zod
+  prisma-kysely:
+    verdict: none
+    note: "No Prisma 8 package emits Kysely types yet."
+  zod-prisma-types:
+    verdict: partial
+    use:
+      - package: prisma-extension-autozod
+        note: "Builds insert and update Zod schemas from contract.json and validates writes. Postgres only; it does not emit the full set of input schemas."
+        source: https://github.com/abzr0o/prisma-extension-autozod
+  prisma-zod-generator:
+    verdict: partial
+    issue: https://github.com/omar-dulaimi/prisma-zod-generator/issues/418
+    use:
+      - package: prisma-extension-autozod
+        note: "Insert and update schemas from contract.json, Postgres only."
+        source: https://github.com/abzr0o/prisma-extension-autozod
+  "@pothos/plugin-prisma":
+    verdict: replacement
+    issue: https://github.com/hayes/pothos/issues/1618
+    use:
+      - package: "@pothos/plugin-prisma-next"
+        note: "Same author. Marked experimental; needs Prisma 8.0.1. Has a migration guide."
+        source: https://pothos-graphql.dev/docs/plugins/prisma-next
+  prisma-erd-generator:
+    verdict: none
+    issue: https://github.com/keonik/prisma-erd-generator/issues/315
+    note: "The maintainer says Prisma 8 support is blocked because the generator model is gone."
+  prisma-dbml-generator:
+    verdict: none
+  prisma-markdown:
+    verdict: none
+  "@quramy/prisma-fabbrica":
+    verdict: none
+  prisma-field-encryption:
+    verdict: partial
+    use:
+      - package: "@cipherstash/stack-prisma"
+        note: "Field-level encryption for Prisma 8 built on CipherStash. Different design; check what it needs before switching."
+        source: https://www.npmjs.com/package/@cipherstash/stack-prisma
+  prisma-mock:
+    verdict: none
+  prisma-nestjs-graphql:
+    verdict: none
+    issue: https://github.com/unlight/prisma-nestjs-graphql/issues/284
+    note: "The ESM fork @quinnjr/nestjs-prisma-graphql says in its README that Prisma 8 is not supported."
+  prisma-docs-generator:
+    verdict: none
+  "@pothos/plugin-prisma-utils":
+    verdict: partial
+    use:
+      - package: "@pothos/plugin-prisma-next"
+        note: "The Prisma 8 plugin from the same repo. It does not say whether it covers the input helpers of plugin-prisma-utils."
+        source: https://pothos-graphql.dev/docs/plugins/prisma-next
+  prisma-json-schema-generator:
+    verdict: none
+  "@cerbos/orm-prisma":
+    verdict: none
+    note: "8.0.0 is the adapter's own version; its peer range is prisma ^6 || ^7 and it ships the cerbos-prisma-datamodel generator."
+  "@onozaty/prisma-db-comments-generator":
+    verdict: none
+  "@riordanpawley/effect-prisma-generator":
+    verdict: replacement
+    use:
+      - package: effect-prisma-generator
+        note: "A different package with the same idea. 1.0 is a runtime library for Prisma 8 on Postgres; nothing is generated."
+        source: https://github.com/m9tdev/effect-prisma-generator
+  "@arthurfiorette/prisma-kysely":
+    verdict: none
+  typegraphql-prisma:
+    verdict: none
+  zod-prisma:
+    verdict: partial
+    note: "Unmaintained since 2022."
+    use:
+      - package: prisma-extension-autozod
+        note: "Insert and update schemas from contract.json, Postgres only."
+        source: https://github.com/abzr0o/prisma-extension-autozod
+  prisma-zero:
+    verdict: none
+  pothos-prisma-generator:
+    verdict: partial
+    use:
+      - package: "@pothos/plugin-prisma-next"
+        note: "Field types come from the contract, so there is no codegen step; the API is different."
+        source: https://pothos-graphql.dev/docs/plugins/prisma-next
+  prisma-generator-typescript-interfaces:
+    verdict: partial
+    note: "`prisma contract emit` writes contract.d.ts. Check whether its types are enough before looking for a replacement."
+  prisma-class-generator:
+    verdict: none
+  drizzle-prisma-generator:
+    verdict: none
+  "@brakebein/prisma-generator-nestjs-dto":
+    verdict: replacement
+    use:
+      - package: "@tommasomeli/prisma-generator-nestjs-dto"
+        note: "Another NestJS DTO generator. Its CLI reads the Prisma 8 contract; class-validator or Zod 4 output."
+        source: https://github.com/tommasomeli/prisma-generator-nestjs-dto
+  prismabox:
+    verdict: none
+  prisma-generator-fake-data:
+    verdict: none
+  prisma-generator-pothos-codegen:
+    verdict: partial
+    use:
+      - package: "@pothos/plugin-prisma-next"
+        note: "Prisma 8 plugin for Pothos; it replaces the codegen with types from the contract."
+        source: https://pothos-graphql.dev/docs/plugins/prisma-next
+  "@tsed/prisma":
+    verdict: none
+    note: "Ships the tsed-prisma generator for Prisma 7."
+  prisma-generator-nestjs-dto:
+    verdict: replacement
+    use:
+      - package: "@tommasomeli/prisma-generator-nestjs-dto"
+        note: "Its CLI reads the Prisma 8 contract."
+        source: https://github.com/tommasomeli/prisma-generator-nestjs-dto
+  "@vegardit/prisma-generator-nestjs-dto":
+    verdict: replacement
+    use:
+      - package: "@tommasomeli/prisma-generator-nestjs-dto"
+        note: "Its CLI reads the Prisma 8 contract."
+        source: https://github.com/tommasomeli/prisma-generator-nestjs-dto

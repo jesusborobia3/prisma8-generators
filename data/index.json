@@ -1,0 +1,1673 @@
+{
+ "date": "2026-12-27",
+ "checked": "2026-12-27",
+ "counts": {
+  "replacement": 6,
+  "partial": 8,
+  "none": 19,
+  "unchecked": 27
+ },
+ "downloads": {
+  "replacement": 912521,
+  "partial": 635629,
+  "none": 1071530,
+  "unchecked": 31324
+ },
+ "generators": [
+  {
+   "name": "prisma-json-types-generator",
+   "version": "6.0.1",
+   "published": "2026-11-09",
+   "weekly_downloads": 713656,
+   "description": "Changes JsonValues to your custom typescript type",
+   "repository": "https://github.com/arthurfiorette/prisma-json-types-generator",
+   "providers": [
+    "prisma-json-types-generator"
+   ],
+   "verdict": "replacement",
+   "note": "",
+   "issue": "",
+   "use": [
+    {
+     "package": "prisma-orm-extension-typed-json",
+     "note": "Its README says it does what prisma-json-types-generator did for Prisma 4-7. Latest is 8.0.0-rc.5 with a peer pinned to @prisma/orm-target-postgres 8.0.0-rc.5.",
+     "source": "https://github.com/omar-dulaimi/prisma-orm-extension-typed-json",
+     "version": "8.0.0-rc.5",
+     "weekly_downloads": 1250
+    },
+    {
+     "package": "@prisma/orm-extension-arktype-json",
+     "note": "Official. Typed jsonb validated with Arktype.",
+     "source": "https://www.npmjs.com/package/@prisma/orm-extension-arktype-json",
+     "version": "8.0.1",
+     "weekly_downloads": 15158
+    },
+    {
+     "package": "prisma-orm-extension-zod",
+     "note": "Typed jsonb validated with Zod 4, Postgres only.",
+     "source": "https://github.com/ryangarber/prisma-orm-extension-zod",
+     "version": "0.4.4",
+     "weekly_downloads": 853
+    }
+   ],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-kysely",
+   "version": "3.2.2",
+   "published": "2026-11-25",
+   "weekly_downloads": 374807,
+   "description": "Generate Kysely database types from a Prisma schema",
+   "repository": "https://github.com/valtyr/prisma-kysely",
+   "providers": [
+    "prisma-kysely"
+   ],
+   "verdict": "none",
+   "note": "No Prisma 8 package emits Kysely types yet.",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "zod-prisma-types",
+   "version": "3.3.11",
+   "published": "2026-01-24",
+   "weekly_downloads": 272555,
+   "description": "Generates zod schemas from Prisma models with advanced validation",
+   "repository": "https://github.com/chrishoermann/zod-prisma-types",
+   "providers": [
+    "zod-prisma-types"
+   ],
+   "verdict": "partial",
+   "note": "",
+   "issue": "",
+   "use": [
+    {
+     "package": "prisma-extension-autozod",
+     "note": "Builds insert and update Zod schemas from contract.json and validates writes. Postgres only; it does not emit the full set of input schemas.",
+     "source": "https://github.com/abzr0o/prisma-extension-autozod",
+     "version": "1.1.0",
+     "weekly_downloads": 34
+    }
+   ],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-zod-generator",
+   "version": "3.3.1",
+   "published": "2026-08-21",
+   "weekly_downloads": 239985,
+   "description": "Prisma 2+ generator to emit Zod schemas from your Prisma schema",
+   "repository": "https://github.com/omar-dulaimi/prisma-zod-generator",
+   "providers": [
+    "prisma-zod-generator",
+    "pzg-pro"
+   ],
+   "verdict": "partial",
+   "note": "",
+   "issue": "https://github.com/omar-dulaimi/prisma-zod-generator/issues/418",
+   "use": [
+    {
+     "package": "prisma-extension-autozod",
+     "note": "Insert and update schemas from contract.json, Postgres only.",
+     "source": "https://github.com/abzr0o/prisma-extension-autozod",
+     "version": "1.1.0",
+     "weekly_downloads": 34
+    }
+   ],
+   "issues_prisma8": [
+    {
+     "url": "https://github.com/omar-dulaimi/prisma-zod-generator/issues/418",
+     "title": "[Feature]: Prisma 8 support",
+     "state": "open",
+     "comments": 1
+    }
+   ]
+  },
+  {
+   "name": "@pothos/plugin-prisma",
+   "version": "4.18.0",
+   "published": "2026-12-24",
+   "weekly_downloads": 170406,
+   "description": "A Pothos plugin for more efficient integration with prisma",
+   "repository": "https://github.com/hayes/pothos",
+   "providers": [
+    "prisma-pothos-types"
+   ],
+   "verdict": "replacement",
+   "note": "",
+   "issue": "https://github.com/hayes/pothos/issues/1618",
+   "use": [
+    {
+     "package": "@pothos/plugin-prisma-next",
+     "note": "Same author. Marked experimental; needs Prisma 8.0.1. Has a migration guide.",
+     "source": "https://pothos-graphql.dev/docs/plugins/prisma-next",
+     "version": "0.2.0",
+     "weekly_downloads": 320
+    }
+   ],
+   "issues_prisma8": [
+    {
+     "url": "https://github.com/hayes/pothos/issues/1618",
+     "title": "Prisma next compatibility",
+     "state": "closed",
+     "comments": 14
+    }
+   ]
+  },
+  {
+   "name": "prisma-erd-generator",
+   "version": "3.4.0",
+   "published": "2026-12-18",
+   "weekly_downloads": 129807,
+   "description": "<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section --> [![All Contributors](https://img.shields.io/badge/all_contributors-25-orange.svg?style=flat-square)](#contributors-) <!-- A",
+   "repository": "https://github.com/keonik/prisma-erd-generator",
+   "providers": [
+    "prisma-erd-generator"
+   ],
+   "verdict": "none",
+   "note": "The maintainer says Prisma 8 support is blocked because the generator model is gone.",
+   "issue": "https://github.com/keonik/prisma-erd-generator/issues/315",
+   "use": [],
+   "issues_prisma8": [
+    {
+     "url": "https://github.com/keonik/prisma-erd-generator/issues/276",
+     "title": "\ud83d\udccd State of the project & 2026 roadmap \u2014 back to active maintenance",
+     "state": "open",
+     "comments": 2
+    },
+    {
+     "url": "https://github.com/keonik/prisma-erd-generator/issues/315",
+     "title": "Prisma 8 support: blocked on the generator plugin model",
+     "state": "open",
+     "comments": 0
+    }
+   ]
+  },
+  {
+   "name": "prisma-dbml-generator",
+   "version": "0.12.0",
+   "published": "2024-02-15",
+   "weekly_downloads": 113164,
+   "description": "Prisma DBML Generator",
+   "repository": "https://github.com/notiz-dev/prisma-dbml-generator",
+   "providers": [
+    "prisma-dbml-generator"
+   ],
+   "verdict": "none",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-markdown",
+   "version": "4.0.1",
+   "published": "2026-11-16",
+   "weekly_downloads": 112507,
+   "description": "Prisma Markdown documents generator including ERD diagrams and comment descriptions",
+   "repository": "https://github.com/samchon/prisma-markdown",
+   "providers": [
+    "prisma-markdown"
+   ],
+   "verdict": "none",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@quramy/prisma-fabbrica",
+   "version": "2.3.3",
+   "published": "2025-12-09",
+   "weekly_downloads": 100135,
+   "description": " Prisma generator for model factories",
+   "repository": "https://github.com/Quramy/prisma-fabbrica",
+   "providers": [
+    "prisma-fabbrica"
+   ],
+   "verdict": "none",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-field-encryption",
+   "version": "1.6.0",
+   "published": "2024-09-24",
+   "weekly_downloads": 60109,
+   "description": "Transparent field-level encryption at rest for Prisma",
+   "repository": "https://github.com/47ng/prisma-field-encryption",
+   "providers": [
+    "prisma-field-encryption"
+   ],
+   "verdict": "partial",
+   "note": "",
+   "issue": "",
+   "use": [
+    {
+     "package": "@cipherstash/stack-prisma",
+     "note": "Field-level encryption for Prisma 8 built on CipherStash. Different design; check what it needs before switching.",
+     "source": "https://www.npmjs.com/package/@cipherstash/stack-prisma",
+     "version": "1.3.0",
+     "weekly_downloads": 255
+    }
+   ],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-mock",
+   "version": "1.1.1",
+   "published": "2026-10-02",
+   "weekly_downloads": 37039,
+   "description": "Mock prisma for unit testing database",
+   "repository": "https://github.com/demonsters/prisma-mock",
+   "providers": [
+    "prisma-mock"
+   ],
+   "verdict": "none",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-nestjs-graphql",
+   "version": "23.2.1",
+   "published": "2026-05-30",
+   "weekly_downloads": 32761,
+   "description": "Generate object types, inputs, args, etc. from prisma schema file for usage with @nestjs/graphql module",
+   "repository": "https://github.com/unlight/prisma-nestjs-graphql",
+   "providers": [
+    "prisma-nestjs-graphql"
+   ],
+   "verdict": "none",
+   "note": "The ESM fork @quinnjr/nestjs-prisma-graphql says in its README that Prisma 8 is not supported.",
+   "issue": "https://github.com/unlight/prisma-nestjs-graphql/issues/284",
+   "use": [],
+   "issues_prisma8": [
+    {
+     "url": "https://github.com/unlight/prisma-nestjs-graphql/issues/284",
+     "title": "Prisma ORM 8 support (no generator blocks)",
+     "state": "open",
+     "comments": 0
+    }
+   ]
+  },
+  {
+   "name": "prisma-docs-generator",
+   "version": "0.8.0",
+   "published": "2023-05-17",
+   "weekly_downloads": 31388,
+   "description": "Documentation reference generator for Prisma Schema",
+   "repository": "https://github.com/pantharshit00/prisma-docs-generator",
+   "providers": [
+    "prisma-docs-generator"
+   ],
+   "verdict": "none",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@pothos/plugin-prisma-utils",
+   "version": "1.3.6",
+   "published": "2026-09-13",
+   "weekly_downloads": 27715,
+   "description": "A Pothos plugin containing utility functions for building prisma inputs",
+   "repository": "https://github.com/hayes/pothos",
+   "providers": [
+    "plugin-prisma-utils"
+   ],
+   "verdict": "partial",
+   "note": "",
+   "issue": "",
+   "use": [
+    {
+     "package": "@pothos/plugin-prisma-next",
+     "note": "The Prisma 8 plugin from the same repo. It does not say whether it covers the input helpers of plugin-prisma-utils.",
+     "source": "https://pothos-graphql.dev/docs/plugins/prisma-next",
+     "version": "0.2.0",
+     "weekly_downloads": 320
+    }
+   ],
+   "issues_prisma8": [
+    {
+     "url": "https://github.com/hayes/pothos/issues/1618",
+     "title": "Prisma next compatibility",
+     "state": "closed",
+     "comments": 14
+    }
+   ]
+  },
+  {
+   "name": "prisma-json-schema-generator",
+   "version": "5.1.5",
+   "published": "2024-06-22",
+   "weekly_downloads": 25192,
+   "description": "JSON generator for prisma schema",
+   "repository": "https://github.com/valentinpalkovic/prisma-json-schema-generator",
+   "providers": [
+    "prisma-json-schema-generator"
+   ],
+   "verdict": "none",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@cerbos/orm-prisma",
+   "version": "8.0.0",
+   "published": "2026-12-22",
+   "weekly_downloads": 24018,
+   "description": "Prisma adapter for Cerbos query plans",
+   "repository": "https://github.com/cerbos/query-plan-adapters",
+   "providers": [
+    "cerbos-prisma-datamodel"
+   ],
+   "verdict": "none",
+   "note": "8.0.0 is the adapter's own version; its peer range is prisma ^6 || ^7 and it ships the cerbos-prisma-datamodel generator.",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@onozaty/prisma-db-comments-generator",
+   "version": "1.8.0",
+   "published": "2026-05-30",
+   "weekly_downloads": 17174,
+   "description": "Generate database comments from Prisma schema",
+   "repository": "https://github.com/onozaty/prisma-db-comments-generator",
+   "providers": [
+    "prisma-db-comments-generator"
+   ],
+   "verdict": "none",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@riordanpawley/effect-prisma-generator",
+   "version": "1.1.4",
+   "published": "2026-05-21",
+   "weekly_downloads": 15381,
+   "description": "Prisma generator for Effect (fork with Prisma 7 support)",
+   "repository": "https://github.com/riordanpawley/effect-prisma-generator",
+   "providers": [
+    "effect-prisma-generator"
+   ],
+   "verdict": "replacement",
+   "note": "",
+   "issue": "",
+   "use": [
+    {
+     "package": "effect-prisma-generator",
+     "note": "A different package with the same idea. 1.0 is a runtime library for Prisma 8 on Postgres; nothing is generated.",
+     "source": "https://github.com/m9tdev/effect-prisma-generator",
+     "version": "1.0.0",
+     "weekly_downloads": 19400
+    }
+   ],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@arthurfiorette/prisma-kysely",
+   "version": "3.1.1",
+   "published": "2026-07-06",
+   "weekly_downloads": 13788,
+   "description": "Generate Kysely database types from a Prisma schema",
+   "repository": "https://github.com/valtyr/prisma-kysely",
+   "providers": [
+    "prisma-kysely"
+   ],
+   "verdict": "none",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "typegraphql-prisma",
+   "version": "0.28.0",
+   "published": "2024-08-07",
+   "weekly_downloads": 11621,
+   "description": "![integration logo](https://raw.githubusercontent.com/MichalLytek/typegraphql-prisma/main/img/integration.png)",
+   "repository": "https://github.com/MichalLytek/typegraphql-prisma",
+   "providers": [
+    "typegraphql-prisma"
+   ],
+   "verdict": "none",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "zod-prisma",
+   "version": "0.5.4",
+   "published": "2022-01-26",
+   "weekly_downloads": 11310,
+   "description": "A Prisma generator that creates Zod schemas for all of your models",
+   "repository": "https://github.com/CarterGrimmeisen/zod-prisma",
+   "providers": [
+    "zod-prisma"
+   ],
+   "verdict": "partial",
+   "note": "Unmaintained since 2022.",
+   "issue": "",
+   "use": [
+    {
+     "package": "prisma-extension-autozod",
+     "note": "Insert and update schemas from contract.json, Postgres only.",
+     "source": "https://github.com/abzr0o/prisma-extension-autozod",
+     "version": "1.1.0",
+     "weekly_downloads": 34
+    }
+   ],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-zero",
+   "version": "0.3.0",
+   "published": "2026-10-09",
+   "weekly_downloads": 11009,
+   "description": "Generate Zero schemas from Prisma ORM schemas",
+   "repository": "https://github.com/rocicorp/prisma-zero",
+   "providers": [
+    "prisma-zero"
+   ],
+   "verdict": "none",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "pothos-prisma-generator",
+   "version": "1.4.0",
+   "published": "2026-11-06",
+   "weekly_downloads": 10630,
+   "description": "Automatic generation of GraphQL schema from prisma schema.",
+   "repository": "https://github.com/node-libraries/pothos-prisma-generator",
+   "providers": [
+    "pothos-prisma-generator"
+   ],
+   "verdict": "partial",
+   "note": "",
+   "issue": "",
+   "use": [
+    {
+     "package": "@pothos/plugin-prisma-next",
+     "note": "Field types come from the contract, so there is no codegen step; the API is different.",
+     "source": "https://pothos-graphql.dev/docs/plugins/prisma-next",
+     "version": "0.2.0",
+     "weekly_downloads": 320
+    }
+   ],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-generator-typescript-interfaces",
+   "version": "3.1.0",
+   "published": "2025-09-04",
+   "weekly_downloads": 10166,
+   "description": "Generate zero-dependency TypeScript interfaces from Prisma schema",
+   "repository": "https://github.com/mogzol/prisma-generator-typescript-interfaces",
+   "providers": [
+    "prisma-generator-typescript-interfaces"
+   ],
+   "verdict": "partial",
+   "note": "`prisma contract emit` writes contract.d.ts. Check whether its types are enough before looking for a replacement.",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-class-generator",
+   "version": "0.7.0",
+   "published": "2026-08-12",
+   "weekly_downloads": 10090,
+   "description": "Prisma generator that emits TypeScript classes decorated for @nestjs/swagger, class-validator, and TypeGraphQL \u2014 DTO/entity classes generated straight from schema.prisma.",
+   "repository": "https://github.com/kimjbstar/prisma-class-generator",
+   "providers": [
+    "prisma-class-generator"
+   ],
+   "verdict": "none",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "drizzle-prisma-generator",
+   "version": "0.1.7",
+   "published": "2024-08-13",
+   "weekly_downloads": 9445,
+   "description": "Generate Drizzle schema from Prisma schema",
+   "repository": "https://github.com/drizzle-team/drizzle-prisma-generator",
+   "providers": [
+    "drizzle-prisma-generator"
+   ],
+   "verdict": "none",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@brakebein/prisma-generator-nestjs-dto",
+   "version": "1.30.0",
+   "published": "2026-06-18",
+   "weekly_downloads": 8335,
+   "description": "Generates DTO and Entity classes from Prisma Schema for NestJS",
+   "repository": "https://github.com/Brakebein/prisma-generator-nestjs-dto",
+   "providers": [
+    "prisma-generator-nestjs-dto"
+   ],
+   "verdict": "replacement",
+   "note": "",
+   "issue": "",
+   "use": [
+    {
+     "package": "@tommasomeli/prisma-generator-nestjs-dto",
+     "note": "Another NestJS DTO generator. Its CLI reads the Prisma 8 contract; class-validator or Zod 4 output.",
+     "source": "https://github.com/tommasomeli/prisma-generator-nestjs-dto",
+     "version": "0.4.0",
+     "weekly_downloads": 253
+    }
+   ],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prismabox",
+   "version": "1.1.26",
+   "published": "2025-12-09",
+   "weekly_downloads": 7934,
+   "description": "Typebox generator for prisma schema",
+   "repository": "https://github.com/m1212e/prismabox",
+   "providers": [
+    "prismabox"
+   ],
+   "verdict": "none",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-generator-fake-data",
+   "version": "0.19.0",
+   "published": "2026-10-15",
+   "weekly_downloads": 6839,
+   "description": "The easiest way to generate mock data based on your Prisma models!",
+   "repository": "https://github.com/kritikio/prisma-generator-fake-data",
+   "providers": [
+    "prisma-generator-fake-data"
+   ],
+   "verdict": "none",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-generator-pothos-codegen",
+   "version": "0.7.2",
+   "published": "2025-12-21",
+   "weekly_downloads": 3159,
+   "description": "A prisma generator that generate input types for Pothos. And optionally generate all crud.",
+   "repository": "https://github.com/Cauen/prisma-generator-pothos-codegen",
+   "providers": [
+    "prisma-generator-pothos-codegen"
+   ],
+   "verdict": "partial",
+   "note": "",
+   "issue": "",
+   "use": [
+    {
+     "package": "@pothos/plugin-prisma-next",
+     "note": "Prisma 8 plugin for Pothos; it replaces the codegen with types from the contract.",
+     "source": "https://pothos-graphql.dev/docs/plugins/prisma-next",
+     "version": "0.2.0",
+     "weekly_downloads": 320
+    }
+   ],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-generator-typegraphql",
+   "version": "1.0.5",
+   "published": "2026-03-31",
+   "weekly_downloads": 3072,
+   "description": "![integration logo](https://raw.githubusercontent.com/MichalLytek/typegraphql-prisma/main/img/integration.png)",
+   "repository": "https://github.com/lucasrivoiro/prisma-generator-typegraphql",
+   "providers": [
+    "prisma-generator-typegraphql"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "nexus-prisma",
+   "version": "2.0.8",
+   "published": "2024-12-09",
+   "weekly_downloads": 3031,
+   "description": "<p align=\"center\">   <img src=\"https://i.imgur.com/8qvElTM.png\" width=\"300\" align=\"center\" />   <h1 align=\"center\"><a style=\"color:black;\" href=\"https://graphql-nexus.github.io/nexus-prisma\">nexus-pri",
+   "repository": "https://github.com/graphql-nexus/nexus-prisma",
+   "providers": [
+    "nexus-prisma"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@vegardit/prisma-generator-nestjs-dto",
+   "version": "1.5.1",
+   "published": "2022-04-08",
+   "weekly_downloads": 2958,
+   "description": "Generates DTO and Entity classes from Prisma Schema for NestJS",
+   "repository": "https://github.com/vegardit/prisma-generator-nestjs-dto",
+   "providers": [
+    "prisma-generator-nestjs-dto"
+   ],
+   "verdict": "replacement",
+   "note": "",
+   "issue": "",
+   "use": [
+    {
+     "package": "@tommasomeli/prisma-generator-nestjs-dto",
+     "note": "Its CLI reads the Prisma 8 contract.",
+     "source": "https://github.com/tommasomeli/prisma-generator-nestjs-dto",
+     "version": "0.4.0",
+     "weekly_downloads": 253
+    }
+   ],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@tsed/prisma",
+   "version": "8.53.6",
+   "published": "2026-12-26",
+   "weekly_downloads": 2812,
+   "description": "Generate Ts.ED JsonSchema based on Prisma models",
+   "repository": "https://github.com/tsedio/tsed",
+   "providers": [
+    "tsed-prisma",
+    "tsed-prisma-esm"
+   ],
+   "verdict": "none",
+   "note": "Ships the tsed-prisma generator for Prisma 7.",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": [
+    {
+     "url": "https://github.com/tsedio/tsed/issues/2927",
+     "title": "[BUG] After upgrading to Prisma 8, the Repository class does not have the Prisma object injected.",
+     "state": "closed",
+     "comments": 7
+    },
+    {
+     "url": "https://github.com/tsedio/tsed/issues/3418",
+     "title": "[BUG] tsed-prisma bin published without shebang since 8.35.0 \u2014 prisma generate fails with shell syntax errors",
+     "state": "closed",
+     "comments": 3
+    },
+    {
+     "url": "https://github.com/tsedio/tsed/issues/3448",
+     "title": "Decimal field generates broken `import { Prisma } from \"@prisma/client\"` when using a custom Prisma Client output path",
+     "state": "closed",
+     "comments": 3
+    }
+   ]
+  },
+  {
+   "name": "@premieroctet/next-admin-generator-prisma",
+   "version": "1.1.0",
+   "published": "2025-07-15",
+   "weekly_downloads": 2637,
+   "description": "Prisma generator for Next-Admin",
+   "repository": "https://github.com/premieroctet/next-admin",
+   "providers": [
+    "next-admin-generator-prisma"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-generator-test-utils",
+   "version": "0.0.48",
+   "published": "2024-06-24",
+   "weekly_downloads": 2505,
+   "description": "A [Prisma generator](https://www.prisma.io/docs/concepts/components/prisma-schema/generators) to create some utility functions useful for writing unit/integration tests.",
+   "repository": "",
+   "providers": [
+    "prisma-generate-test-utils"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@passionfroot/prisma-generator-zero",
+   "version": "0.4.0",
+   "published": "2025-06-29",
+   "weekly_downloads": 2285,
+   "description": "A Prisma generator for generating Zero schema with ease",
+   "repository": "https://github.com/Passionfroot/prisma-generator-zero",
+   "providers": [
+    "prisma-generator-zero"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-generator-nestjs-dto",
+   "version": "1.1.4",
+   "published": "2022-11-04",
+   "weekly_downloads": 1785,
+   "description": "Generates DTO and Entity classes from Prisma Schema for NestJS",
+   "repository": "https://gitlab.com/risserlabs/nestjs/prisma-generator-nestjs-dto",
+   "providers": [
+    "prisma-generator-nestjs-dto"
+   ],
+   "verdict": "replacement",
+   "note": "",
+   "issue": "",
+   "use": [
+    {
+     "package": "@tommasomeli/prisma-generator-nestjs-dto",
+     "note": "Its CLI reads the Prisma 8 contract.",
+     "source": "https://github.com/tommasomeli/prisma-generator-nestjs-dto",
+     "version": "0.4.0",
+     "weekly_downloads": 253
+    }
+   ],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@dashild/prisma",
+   "version": "0.1.0-alpha.28",
+   "published": "2026-12-27",
+   "weekly_downloads": 1500,
+   "description": "Official Prisma generator that extracts the metadata Dashild consumes",
+   "repository": "https://github.com/dashild/dashild",
+   "providers": [
+    "dashild-prisma-generator"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-generator-drizzle",
+   "version": "0.7.6",
+   "published": "2024-07-05",
+   "weekly_downloads": 1395,
+   "description": "A Prisma generator for generating Drizzle schema with ease",
+   "repository": "https://github.com/fdarian/prisma-generator-drizzle",
+   "providers": [
+    "prisma-generator-drizzle"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-generator-plantuml-erd",
+   "version": "1.7.1",
+   "published": "2025-11-09",
+   "weekly_downloads": 1350,
+   "description": "Provide a description about your generator",
+   "repository": "https://github.com/dbgso/prisma-generator-plantuml-erd",
+   "providers": [
+    "prisma-generator-plantuml-erd"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-appsync",
+   "version": "1.0.2",
+   "published": "2024-01-11",
+   "weekly_downloads": 1294,
+   "description": "\u26a1 AppSync GraphQL API Generator for \u25ed Prisma ORM.",
+   "repository": "https://github.com/maoosi/prisma-appsync",
+   "providers": [
+    "prisma-appsync"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@cerebruminc/typegraphql-prisma",
+   "version": "1.0.1",
+   "published": "2026-08-18",
+   "weekly_downloads": 998,
+   "description": "![integration logo](https://raw.githubusercontent.com/cerebruminc/typegraphql-prisma/main/img/integration.png)",
+   "repository": "https://github.com/cerebruminc/typegraphql-prisma",
+   "providers": [
+    "typegraphql-prisma"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": [
+    {
+     "url": "https://github.com/cerebruminc/typegraphql-prisma/issues/8",
+     "title": "Support prisma 8",
+     "state": "open",
+     "comments": 0
+    }
+   ]
+  },
+  {
+   "name": "prisma-json-generator",
+   "version": "0.1.5",
+   "published": "2025-10-15",
+   "weekly_downloads": 956,
+   "description": "Expose the Prisma schema as JSON, including comments and annotations",
+   "repository": "https://github.com/svengau/prisma-json-generator",
+   "providers": [
+    "prisma-json-generator"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-safe-delete",
+   "version": "5.0.0",
+   "published": "2026-02-26",
+   "weekly_downloads": 905,
+   "description": "A Prisma generator that creates a type-safe wrapper for soft deletion with automatic cascade support",
+   "repository": "https://github.com/EddieRydell/prisma-safe-delete",
+   "providers": [
+    "prisma-safe-delete"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-class-validator-generator",
+   "version": "6.2.1",
+   "published": "2026-07-28",
+   "weekly_downloads": 819,
+   "description": "Prisma 2+ generator to emit typescript models of your database with class validator",
+   "repository": "https://github.com/omar-dulaimi/prisma-class-validator-generator",
+   "providers": [
+    "prisma-class-validator-generator"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-generator-flavoured-ids",
+   "version": "2.3.1",
+   "published": "2026-05-20",
+   "weekly_downloads": 781,
+   "description": "Generate strongly typed IDs for Prisma Client",
+   "repository": "https://github.com/Hatko/prisma-generator-flavoured-ids",
+   "providers": [
+    "prisma-generator-flavoured-ids"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-client-types-generator",
+   "version": "2.0.0",
+   "published": "2025-12-23",
+   "weekly_downloads": 754,
+   "description": "Generate safe types for the browser and other uses",
+   "repository": "https://github.com/codeledge/prisma-tools",
+   "providers": [
+    "prisma-client-types-generator"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-types-generator",
+   "version": "1.3.2",
+   "published": "2022-12-26",
+   "weekly_downloads": 746,
+   "description": "Generates DTO and Entity classes from Prisma Schema for NestJS",
+   "repository": "https://github.com/yanmarinich/prisma-types-generator",
+   "providers": [
+    "prisma-types-generator"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-typescript-enum-generator",
+   "version": "1.0.2",
+   "published": "2025-07-18",
+   "weekly_downloads": 702,
+   "description": "Prisma generator that creates TypeScript enums from Prisma schema enums",
+   "repository": "",
+   "providers": [
+    "prisma-typescript-enum-generator"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-typebox-generator",
+   "version": "2.1.0",
+   "published": "2023-08-31",
+   "weekly_downloads": 699,
+   "description": "Typebox generator for prisma schema",
+   "repository": "https://github.com/adeyahya/prisma-typebox-generator",
+   "providers": [
+    "prisma-typebox-generator"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-vir",
+   "version": "4.6.1",
+   "published": "2026-12-03",
+   "weekly_downloads": 668,
+   "description": "Helpers for Prisma.",
+   "repository": "https://github.com/electrovir/prisma-vir",
+   "providers": [
+    "prisma-block-or-throw",
+    "prisma-branded-fields",
+    "prisma-exact-where",
+    "prisma-format",
+    "prisma-join-tables",
+    "prisma-shapes",
+    "prisma-string-dates"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@quinnjr/nestjs-prisma-graphql",
+   "version": "2.0.1",
+   "published": "2026-12-24",
+   "weekly_downloads": 647,
+   "description": "Generate NestJS GraphQL types from Prisma schema - ESM-first for Prisma 7",
+   "repository": "https://github.com/quinnjr/nestjs-prisma-graphql",
+   "providers": [
+    "nestjs-prisma-graphql"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@pixeldrive/prisma-zod-generator",
+   "version": "2.1.4",
+   "published": "2026-03-11",
+   "weekly_downloads": 571,
+   "description": "Prisma 2+ generator to emit Zod schemas from your Prisma schema",
+   "repository": "https://github.com/SimonLoir/prisma-zod-generator",
+   "providers": [
+    "prisma-zod-generator",
+    "pzg-pro"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-trpc-generator",
+   "version": "3.1.0",
+   "published": "2026-07-28",
+   "weekly_downloads": 567,
+   "description": "Prisma 2+ generator to emit fully implemented tRPC routers",
+   "repository": "https://github.com/omar-dulaimi/prisma-trpc-generator",
+   "providers": [
+    "prisma-trpc-generator"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-openapi",
+   "version": "1.6.1",
+   "published": "2026-08-03",
+   "weekly_downloads": 537,
+   "description": "Generate OpenAPI documentation from prisma schema",
+   "repository": "https://github.com/nitzano/prisma-openapi",
+   "providers": [
+    "prisma-openapi"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@ahmafi/zod-prisma",
+   "version": "0.5.9",
+   "published": "2024-03-30",
+   "weekly_downloads": 513,
+   "description": "A Prisma generator that creates Zod schemas for all of your models",
+   "repository": "https://github.com/ahmafi/zod-prisma",
+   "providers": [
+    "zod-prisma"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "prisma-trpc-shield-generator",
+   "version": "1.0.3",
+   "published": "2026-07-28",
+   "weekly_downloads": 483,
+   "description": "Prisma 7 generator that emits a tRPC Shield from your Prisma schema",
+   "repository": "https://github.com/omar-dulaimi/prisma-trpc-shield-generator",
+   "providers": [
+    "prisma-trpc-shield-generator"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@electric-sql/prisma-generator",
+   "version": "1.1.5",
+   "published": "2024-05-07",
+   "weekly_downloads": 463,
+   "description": "A Prisma generator that creates a DB description object using the schemas generated by zod-prisma-types.",
+   "repository": "https://github.com/chrishoermann/zod-prisma-types",
+   "providers": [
+    "electric-sql-prisma-generator"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  },
+  {
+   "name": "@genseki/prisma-generator",
+   "version": "0.1.12",
+   "published": "2026-09-01",
+   "weekly_downloads": 446,
+   "description": "",
+   "repository": "",
+   "providers": [
+    "prisma-genseki-generator"
+   ],
+   "verdict": "unchecked",
+   "note": "",
+   "issue": "",
+   "use": [],
+   "issues_prisma8": []
+  }
+ ],
+ "providers": {
+  "prisma-json-types-generator": [
+   "prisma-json-types-generator"
+  ],
+  "prisma-kysely": [
+   "prisma-kysely",
+   "@arthurfiorette/prisma-kysely"
+  ],
+  "zod-prisma-types": [
+   "zod-prisma-types"
+  ],
+  "prisma-zod-generator": [
+   "prisma-zod-generator",
+   "@pixeldrive/prisma-zod-generator"
+  ],
+  "pzg-pro": [
+   "prisma-zod-generator",
+   "@pixeldrive/prisma-zod-generator"
+  ],
+  "prisma-pothos-types": [
+   "@pothos/plugin-prisma"
+  ],
+  "prisma-erd-generator": [
+   "prisma-erd-generator"
+  ],
+  "prisma-dbml-generator": [
+   "prisma-dbml-generator"
+  ],
+  "prisma-markdown": [
+   "prisma-markdown"
+  ],
+  "prisma-fabbrica": [
+   "@quramy/prisma-fabbrica"
+  ],
+  "prisma-field-encryption": [
+   "prisma-field-encryption"
+  ],
+  "prisma-mock": [
+   "prisma-mock"
+  ],
+  "prisma-nestjs-graphql": [
+   "prisma-nestjs-graphql"
+  ],
+  "prisma-docs-generator": [
+   "prisma-docs-generator"
+  ],
+  "plugin-prisma-utils": [
+   "@pothos/plugin-prisma-utils"
+  ],
+  "prisma-json-schema-generator": [
+   "prisma-json-schema-generator"
+  ],
+  "cerbos-prisma-datamodel": [
+   "@cerbos/orm-prisma"
+  ],
+  "prisma-db-comments-generator": [
+   "@onozaty/prisma-db-comments-generator"
+  ],
+  "effect-prisma-generator": [
+   "@riordanpawley/effect-prisma-generator"
+  ],
+  "typegraphql-prisma": [
+   "typegraphql-prisma",
+   "@cerebruminc/typegraphql-prisma"
+  ],
+  "zod-prisma": [
+   "zod-prisma",
+   "@ahmafi/zod-prisma"
+  ],
+  "prisma-zero": [
+   "prisma-zero"
+  ],
+  "pothos-prisma-generator": [
+   "pothos-prisma-generator"
+  ],
+  "prisma-generator-typescript-interfaces": [
+   "prisma-generator-typescript-interfaces"
+  ],
+  "prisma-class-generator": [
+   "prisma-class-generator"
+  ],
+  "drizzle-prisma-generator": [
+   "drizzle-prisma-generator"
+  ],
+  "prisma-generator-nestjs-dto": [
+   "prisma-generator-nestjs-dto",
+   "@brakebein/prisma-generator-nestjs-dto",
+   "@vegardit/prisma-generator-nestjs-dto"
+  ],
+  "prismabox": [
+   "prismabox"
+  ],
+  "prisma-generator-fake-data": [
+   "prisma-generator-fake-data"
+  ],
+  "prisma-generator-pothos-codegen": [
+   "prisma-generator-pothos-codegen"
+  ],
+  "prisma-generator-typegraphql": [
+   "prisma-generator-typegraphql"
+  ],
+  "nexus-prisma": [
+   "nexus-prisma"
+  ],
+  "tsed-prisma": [
+   "@tsed/prisma"
+  ],
+  "tsed-prisma-esm": [
+   "@tsed/prisma"
+  ],
+  "next-admin-generator-prisma": [
+   "@premieroctet/next-admin-generator-prisma"
+  ],
+  "prisma-generate-test-utils": [
+   "prisma-generator-test-utils"
+  ],
+  "prisma-generator-zero": [
+   "@passionfroot/prisma-generator-zero"
+  ],
+  "dashild-prisma-generator": [
+   "@dashild/prisma"
+  ],
+  "prisma-generator-drizzle": [
+   "prisma-generator-drizzle"
+  ],
+  "prisma-generator-plantuml-erd": [
+   "prisma-generator-plantuml-erd"
+  ],
+  "prisma-appsync": [
+   "prisma-appsync"
+  ],
+  "prisma-json-generator": [
+   "prisma-json-generator"
+  ],
+  "prisma-safe-delete": [
+   "prisma-safe-delete"
+  ],
+  "prisma-class-validator-generator": [
+   "prisma-class-validator-generator"
+  ],
+  "prisma-generator-flavoured-ids": [
+   "prisma-generator-flavoured-ids"
+  ],
+  "prisma-client-types-generator": [
+   "prisma-client-types-generator"
+  ],
+  "prisma-types-generator": [
+   "prisma-types-generator"
+  ],
+  "prisma-typescript-enum-generator": [
+   "prisma-typescript-enum-generator"
+  ],
+  "prisma-typebox-generator": [
+   "prisma-typebox-generator"
+  ],
+  "prisma-block-or-throw": [
+   "prisma-vir"
+  ],
+  "prisma-branded-fields": [
+   "prisma-vir"
+  ],
+  "prisma-exact-where": [
+   "prisma-vir"
+  ],
+  "prisma-format": [
+   "prisma-vir"
+  ],
+  "prisma-join-tables": [
+   "prisma-vir"
+  ],
+  "prisma-shapes": [
+   "prisma-vir"
+  ],
+  "prisma-string-dates": [
+   "prisma-vir"
+  ],
+  "nestjs-prisma-graphql": [
+   "@quinnjr/nestjs-prisma-graphql"
+  ],
+  "prisma-trpc-generator": [
+   "prisma-trpc-generator"
+  ],
+  "prisma-openapi": [
+   "prisma-openapi"
+  ],
+  "prisma-trpc-shield-generator": [
+   "prisma-trpc-shield-generator"
+  ],
+  "electric-sql-prisma-generator": [
+   "@electric-sql/prisma-generator"
+  ],
+  "prisma-genseki-generator": [
+   "@genseki/prisma-generator"
+  ]
+ },
+ "extensions": [
+  {
+   "name": "@alchemy.run/prisma",
+   "version": "2.0.0-beta.88",
+   "published": "2026-12-03",
+   "weekly_downloads": 58367,
+   "description": "Prisma Postgres, Compute and ORM for Alchemy.",
+   "repository": "https://github.com/alchemy-run/alchemy"
+  },
+  {
+   "name": "@prisma/orm-extension-pgvector",
+   "version": "8.0.1",
+   "published": "2026-12-22",
+   "weekly_downloads": 23462,
+   "description": "pgvector embedding columns, distance operators, and indexes for Prisma 8",
+   "repository": "https://github.com/prisma/orm"
+  },
+  {
+   "name": "effect-prisma-generator",
+   "version": "1.0.0",
+   "published": "2026-12-26",
+   "weekly_downloads": 19400,
+   "description": "Effect services for Prisma ORM 8: queries, transactions and typed errors",
+   "repository": "https://github.com/m9tdev/effect-prisma-generator"
+  },
+  {
+   "name": "@prisma/orm-extension-postgis",
+   "version": "8.0.1",
+   "published": "2026-12-22",
+   "weekly_downloads": 17287,
+   "description": "PostGIS geometry types, operators, and indexes for Prisma 8",
+   "repository": "https://github.com/prisma/orm"
+  },
+  {
+   "name": "@prisma/orm-extension-supabase",
+   "version": "8.0.1-ea.0",
+   "published": "2026-12-22",
+   "weekly_downloads": 15612,
+   "description": "Supabase auth schema, RLS policies, and request-scoped roles for Prisma 8",
+   "repository": "https://github.com/prisma/orm"
+  },
+  {
+   "name": "@prisma/orm-extension-arktype-json",
+   "version": "8.0.1",
+   "published": "2026-12-22",
+   "weekly_downloads": 15158,
+   "description": "Arktype-validated JSON columns for Prisma 8",
+   "repository": "https://github.com/prisma/orm"
+  },
+  {
+   "name": "@prisma/orm-extension-middleware-cache",
+   "version": "8.0.1",
+   "published": "2026-12-22",
+   "weekly_downloads": 14616,
+   "description": "Family-agnostic caching middleware for Prisma 8 runtimes",
+   "repository": "https://github.com/prisma/orm"
+  },
+  {
+   "name": "@prisma/orm-extension-paradedb",
+   "version": "8.0.0-rc.29",
+   "published": "2026-12-18",
+   "weekly_downloads": 1252,
+   "description": "ParadeDB BM25 full-text search indexes and operators for Prisma 8",
+   "repository": "https://github.com/prisma/orm-extension-paradedb"
+  },
+  {
+   "name": "prisma-orm-extension-typed-json",
+   "version": "8.0.0-rc.5",
+   "published": "2026-08-22",
+   "weekly_downloads": 1250,
+   "description": "Typed JSON and typed text columns for Prisma 8 with no validator dependency. The prisma-json-types-generator idea, as a Prisma 8 extension.",
+   "repository": "https://github.com/omar-dulaimi/prisma-orm-extension-typed-json"
+  },
+  {
+   "name": "@imqueue/pg-prisma",
+   "version": "3.3.0",
+   "published": "2026-11-24",
+   "weekly_downloads": 898,
+   "description": "Prisma Next (8.x) / Postgres toolkit for Node.js & TypeScript microservices \u2014 query middlewares (soft-delete, authorship, audit, access-scope) derived from the emitted contract, row archiving and chan",
+   "repository": "https://github.com/imqueue/pg-prisma"
+  },
+  {
+   "name": "prisma-orm-extension-zod",
+   "version": "0.4.4",
+   "published": "2026-12-23",
+   "weekly_downloads": 853,
+   "description": "Zod schemas for Prisma 8.",
+   "repository": "https://github.com/ryangarber/prisma-orm-extension-zod"
+  },
+  {
+   "name": "better-auth-prisma-orm",
+   "version": "0.2.7",
+   "published": "2026-12-24",
+   "weekly_downloads": 821,
+   "description": "Typed Better Auth fields for Prisma 8.",
+   "repository": "https://github.com/ryangarber/better-auth-prisma-orm"
+  },
+  {
+   "name": "better-auth-adapter-prisma8",
+   "version": "0.8.0",
+   "published": "2026-12-24",
+   "weekly_downloads": 784,
+   "description": "Better Auth database adapter for Prisma 8 (Prisma Next, contract-first) \u2014 built from scratch against the db.orm runtime, not a port of the classic Prisma Client adapter.",
+   "repository": "https://github.com/lamberto15/better-auth-adapter-prisma8"
+  },
+  {
+   "name": "@sunxjs/prisma",
+   "version": "0.0.4",
+   "published": "2026-12-24",
+   "weekly_downloads": 772,
+   "description": "Prisma 8 integration for @sunxjs/core and Bun: registers @prisma/orm-postgres and @prisma/orm-sqlite runtimes, propagates AsyncLocalStorage transactions via @Transactional() and PrismaTransactionHost,",
+   "repository": "https://github.com/yibird/sunx"
+  },
+  {
+   "name": "prisma-orm-extension-opentelemetry",
+   "version": "3.1.0",
+   "published": "2026-12-23",
+   "weekly_downloads": 477,
+   "description": "Production-ready OpenTelemetry tracing middleware for Prisma 8 built on CrossFamilyMiddleware SPI and ADR 271 activity lifecycle",
+   "repository": "https://github.com/Ritwikcp-ctrl/prisma-OpenTel-middleware"
+  },
+  {
+   "name": "prisma-orm-extension-sentry",
+   "version": "3.1.0",
+   "published": "2026-12-23",
+   "weekly_downloads": 376,
+   "description": "Sentry middleware for Prisma ORM 8. Maps Prisma activity trees to Sentry span trees with filtering and custom attributes.",
+   "repository": "https://github.com/Ritwikcp-ctrl/sentry-prisma-middleware"
+  },
+  {
+   "name": "@ohos-npm-ports/prisma",
+   "version": "8.0.0-rc.45-1",
+   "published": "2026-12-21",
+   "weekly_downloads": 322,
+   "description": "The Prisma CLI: one binary for the ORM, Composer, and the Prisma Developer Platform.",
+   "repository": "https://github.com/ohos-node/ohos-npm-ports"
+  },
+  {
+   "name": "@pothos/plugin-prisma-next",
+   "version": "0.2.0",
+   "published": "2026-12-24",
+   "weekly_downloads": 320,
+   "description": "Pothos integration for the Prisma ORM 8 SQL collection client",
+   "repository": "https://github.com/hayes/pothos"
+  },
+  {
+   "name": "prisma-ltree",
+   "version": "0.10.0",
+   "published": "2026-12-21",
+   "weekly_downloads": 285,
+   "description": "Prisma 8 extension pack for PostgreSQL's ltree hierarchical tree data type.",
+   "repository": "https://github.com/slovakian/prisma-ltree"
+  },
+  {
+   "name": "@cipherstash/stack-prisma",
+   "version": "1.3.0",
+   "published": "2026-12-21",
+   "weekly_downloads": 255,
+   "description": "CipherStash extension for Prisma ORM 8: searchable application-layer field-level encryption for Postgres (EQL v3), with domain-typed encrypted columns, the eql* query operators, bulk encrypt/decrypt m",
+   "repository": "https://github.com/cipherstash/stack"
+  },
+  {
+   "name": "@tommasomeli/prisma-generator-nestjs-dto",
+   "version": "0.4.0",
+   "published": "2026-12-22",
+   "weekly_downloads": 253,
+   "description": "A pluggable Prisma generator (Prisma 5-7 and Prisma ORM 8 contracts) that produces NestJS DTOs (Create/Update/Entity) with Swagger metadata and class-validator decorators, or framework-free Zod 4 sche",
+   "repository": "https://github.com/tommasomeli/prisma-generator-nestjs-dto"
+  },
+  {
+   "name": "@modelhub-solutions/prisma-orm-multitenancy",
+   "version": "0.1.2",
+   "published": "2026-12-23",
+   "weekly_downloads": 229,
+   "description": "Claim-based multi-tenancy for Prisma ORM 8: middleware that scopes reads and writes on the models you list to the signed-in user's tenant.",
+   "repository": "https://github.com/modelhub-solutions/multitenancy-js"
+  },
+  {
+   "name": "prisma-orm-extension-audit",
+   "version": "3.2.0",
+   "published": "2026-12-23",
+   "weekly_downloads": 222,
+   "description": "Statement-level audit logging middleware for Prisma ORM 8.",
+   "repository": "https://github.com/Ritwikcp-ctrl/prisma8-audit-middleware"
+  },
+  {
+   "name": "@btravstack/prisma",
+   "version": "0.64.1",
+   "published": "2026-12-09",
+   "weekly_downloads": 205,
+   "description": "The Prisma starter for @btravstack/core: DATABASE_URL through Config, the Postgres driver adapter, and a client whose pool is the application scope's",
+   "repository": "https://github.com/btravstack/btravstack"
+  },
+  {
+   "name": "@prisma-idb/sync-server-sql",
+   "version": "0.11.0",
+   "published": "2026-11-21",
+   "weekly_downloads": 130,
+   "description": "Prisma 8 IDB \u2014 SQL execution adapter for sync-server (ownership checks + push/pull against a Prisma 8 SQL ORM client)",
+   "repository": "https://github.com/prisma-idb/prisma-idb"
+  },
+  {
+   "name": "@prisma-idb/driver-idb",
+   "version": "0.17.0",
+   "published": "2026-11-21",
+   "weekly_downloads": 112,
+   "description": "Prisma 8 IDB family \u2014 driver (wraps window.indexedDB for the execution stack)",
+   "repository": "https://github.com/prisma-idb/prisma-idb"
+  },
+  {
+   "name": "@prisma-idb/sync-extension-idb",
+   "version": "0.13.0",
+   "published": "2026-11-21",
+   "weekly_downloads": 108,
+   "description": "Prisma 8 IDB \u2014 outbox sync extension (ORM wrapper, SyncWorker, push/pull client logic)",
+   "repository": "https://github.com/prisma-idb/prisma-idb"
+  },
+  {
+   "name": "@prisma-idb/target-idb",
+   "version": "0.17.0",
+   "published": "2026-11-21",
+   "weekly_downloads": 87,
+   "description": "Prisma 8 IDB family \u2014 target pack (identity, migration runner, DDL op factories)",
+   "repository": "https://github.com/prisma-idb/prisma-idb"
+  },
+  {
+   "name": "@prisma-idb/adapter-idb",
+   "version": "0.17.0",
+   "published": "2026-11-21",
+   "weekly_downloads": 78,
+   "description": "Prisma 8 IDB family \u2014 adapter (lowers query AST to opaque IDB plan body)",
+   "repository": "https://github.com/prisma-idb/prisma-idb"
+  },
+  {
+   "name": "@prisma-idb/client-idb",
+   "version": "0.17.0",
+   "published": "2026-11-21",
+   "weekly_downloads": 74,
+   "description": "Prisma 8 IDB family \u2014 ORM client (idbOrm typed query builder)",
+   "repository": "https://github.com/prisma-idb/prisma-idb"
+  },
+  {
+   "name": "@prisma-idb/sync-server",
+   "version": "0.9.2",
+   "published": "2026-11-21",
+   "weekly_downloads": 66,
+   "description": "Prisma 8 IDB \u2014 sync ownership DAG (server-side push authorization + pull scoping, ADR 014)",
+   "repository": "https://github.com/prisma-idb/prisma-idb"
+  },
+  {
+   "name": "@prisma-idb/runtime-idb",
+   "version": "0.17.0",
+   "published": "2026-11-21",
+   "weekly_downloads": 55,
+   "description": "Prisma 8 IDB family \u2014 runtime (RuntimeCore subclass that wires adapter + driver)",
+   "repository": "https://github.com/prisma-idb/prisma-idb"
+  },
+  {
+   "name": "prisma-orm-extension-citext",
+   "version": "0.2.0",
+   "published": "2026-10-14",
+   "weekly_downloads": 54,
+   "description": "Case-insensitive text (PostgreSQL citext) columns for Prisma 8.",
+   "repository": "https://github.com/mylescarrick/prisma-orm-extension-citext"
+  },
+  {
+   "name": "@prisma-idb/family-idb",
+   "version": "0.17.0",
+   "published": "2026-11-21",
+   "weekly_downloads": 53,
+   "description": "Prisma 8 IDB family \u2014 control-plane descriptor and family instance (CLI/config integration)",
+   "repository": "https://github.com/prisma-idb/prisma-idb"
+  },
+  {
+   "name": "prisma-extension-autozod",
+   "version": "1.1.0",
+   "published": "2026-11-06",
+   "weekly_downloads": 34,
+   "description": "Contract-aware compile-time linting and runtime Zod validation for Prisma ORM 8 (@prisma/orm-postgres)",
+   "repository": "https://github.com/abzr0o/prisma-extension-autozod"
+  },
+  {
+   "name": "prisma-ydb",
+   "version": "0.1.0-rc.9",
+   "published": "2026-10-28",
+   "weekly_downloads": 22,
+   "description": "Native YDB driver, Prisma ORM 8 target and migrations",
+   "repository": "https://github.com/knaus94/prisma-ydb"
+  },
+  {
+   "name": "prisma-orm-sentry",
+   "version": "1.0.0",
+   "published": "2026-12-05",
+   "weekly_downloads": 19,
+   "description": "Sentry middleware for Prisma ORM 8. Maps Prisma activity trees to Sentry span trees with filtering and custom attributes.",
+   "repository": "https://github.com/Ritwikcp-ctrl/sentry-prisma-middleware"
+  },
+  {
+   "name": "prisma-orm-extension-zod-json",
+   "version": "8.0.0-rc.5",
+   "published": "2026-08-22",
+   "weekly_downloads": 15,
+   "description": "Typed JSON columns for Prisma, described and enforced by zod. Implements the zod/json@1 codec.",
+   "repository": "https://github.com/omar-dulaimi/prisma-orm-extension-zod-json"
+  }
+ ]
+}

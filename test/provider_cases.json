@@ -1,0 +1,15 @@
+[
+ ["prisma-client-js", null],
+ ["prisma-client", null],
+ ["prisma-json-types-generator", "prisma-json-types-generator"],
+ ["npx prisma-erd-generator", "prisma-erd-generator"],
+ ["pnpm exec zod-prisma-types", "zod-prisma-types"],
+ ["node node_modules/prisma-dbml-generator/dist/generator.js", "prisma-dbml-generator"],
+ ["node ./node_modules/@quramy/prisma-fabbrica/scripts/gen.js", "@quramy/prisma-fabbrica"],
+ ["./generators/mine.js", null],
+ ["node ./scripts/gen.js", null],
+ ["prisma-markdown@4.0.1", "prisma-markdown"],
+ ["@pothos/plugin-prisma@4", "@pothos/plugin-prisma"],
+ ["env:GEN", null],
+ ["tsed-prisma", "tsed-prisma"]
+]

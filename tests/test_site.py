@@ -58,6 +58,20 @@ class Page(unittest.TestCase):
         self.assertNotIn("<script>", r)
         self.assertIn("a &amp; b", r)
 
+    def test_rc_replacement_badge(self):
+        use = {"package": "example-extension", "note": "example", "source": "https://example.com"}
+        generator = {**IDX["generators"][0], "use": []}
+        badge = '<span class="v rc">rc build</span>'
+        for version in ("8.0.0-rc.5", "8.1.0", "", None):
+            with self.subTest(version=version):
+                replacement = {**use, "version": version}
+                row = p8site.row_html({**generator, "use": [replacement]})
+                if version == "8.0.0-rc.5":
+                    self.assertIn(f'{version} {badge}:', row)
+                else:
+                    self.assertNotIn(badge, row)
+        self.assertNotIn(badge, p8site.row_html({**generator, "use": [use]}))
+
     def test_mobile_viewport(self):
         self.assertIn('name="viewport"', self.html)
         self.assertIn("@media (max-width:700px)", self.html)

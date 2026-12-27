@@ -1,0 +1,59 @@
+name: weekly index
+# Refreshes npm data, rebuilds data/index.json, records verdict changes and new
+# Prisma 8 packages, and opens an issue when new packages need a look.
+on:
+  schedule:
+    - cron: '41 5 * * 2'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyyaml==6.0.2
+      - name: Rebuild the index from npm
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp data/index.json "$RUNNER_TEMP/old.json"
+          python3 scripts/fetch.py
+          python3 scripts/enrich.py
+          python3 scripts/build.py
+          python3 scripts/events.py "$RUNNER_TEMP/old.json" data/index.json --new-ext-file "$RUNNER_TEMP/new-ext.md"
+      - name: Tests
+        run: npm test
+      - name: Commit data
+        run: |
+          git config user.name "prisma8-generators bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "data: weekly index $(date -u +%F)"
+          # Other pushes may land while this job runs: rebase (the fresh data wins) and retry.
+          ok=0
+          for n in 1 2 3; do
+            if git pull --rebase -X theirs -q origin main && git push; then ok=1; break; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((n * 15))
+          done
+          [ "$ok" = 1 ]
+      - name: Open an issue for new Prisma 8 packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f="$RUNNER_TEMP/new-ext.md"
+          [ -s "$f" ] || { echo "no new packages"; exit 0; }
+          gh issue create --title "New Prisma 8 packages on npm ($(date -u +%F))" --label map --body-file "$f" \
+            || gh issue create --title "New Prisma 8 packages on npm ($(date -u +%F))" --body-file "$f"

@@ -4,10 +4,12 @@ Prisma 8 (stable since 8.0.1, 22 December 2026) has no `generator` blocks. `pris
 
 This repo answers one question for each of them: **what do I use instead on Prisma 8?**
 
+The table, with one anchor per generator and filters, is at **https://jesusborobia3.github.io/prisma8-generators/**. An [RSS feed](https://jesusborobia3.github.io/prisma8-generators/feed.xml) lists verdict changes and new Prisma 8 packages on npm. The index is rebuilt every Tuesday; when new Prisma 8 packages appear, the workflow opens an issue so someone checks whether they replace a generator.
+
 ```sh
-npx prisma8-generators            # looks for schema.prisma, prisma/schema.prisma, prisma/schema/
-npx prisma8-generators path/to/schema.prisma --format markdown
-npx prisma8-generators --strict   # exit 1 if a generator has no Prisma 8 path (for CI)
+npx github:jesusborobia3/prisma8-generators            # looks for schema.prisma, prisma/schema.prisma, prisma/schema/
+npx github:jesusborobia3/prisma8-generators path/to/schema.prisma --format markdown
+npx github:jesusborobia3/prisma8-generators --strict   # exit 1 if a generator has no Prisma 8 path (for CI)
 ```
 
 Example output (Documenso's schema):
@@ -47,6 +49,7 @@ Rebuild:
 python3 scripts/fetch.py    # ~12 min, npm registry only
 python3 scripts/enrich.py   # README and GitHub issue signals for the top 60 (uses $GH_TOKEN if set)
 python3 scripts/build.py    # validates map.yaml and writes data/index.json
+python3 scripts/site.py     # writes site/ (index.html, feed.xml, index.json)
 npm test
 ```
 

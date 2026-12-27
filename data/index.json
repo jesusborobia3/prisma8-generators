@@ -35,7 +35,7 @@
    "use": [
     {
      "package": "prisma-orm-extension-typed-json",
-     "note": "Its README says it does what prisma-json-types-generator did for Prisma 4-7. Latest is 8.0.0-rc.5 with a peer pinned to @prisma/orm-target-postgres 8.0.0-rc.5.",
+     "note": "Its README says it does what prisma-json-types-generator did for Prisma 4-7. Latest is 8.0.0-rc.5 with a peer pinned to @prisma/orm-target-postgres 8.0.0-rc.5, a test build that Prisma no longer fixes; it will not install next to release 8.0 (8.0.1) until it gets a new version.",
      "source": "https://github.com/omar-dulaimi/prisma-orm-extension-typed-json",
      "version": "8.0.0-rc.5",
      "weekly_downloads": 1250

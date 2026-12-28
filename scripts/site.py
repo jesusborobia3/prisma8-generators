@@ -61,9 +61,10 @@ def row_html(g):
         extra.append(f'<p>Not checked by hand yet. <a href="{REPO}/blob/main/data/map.yaml">Add it to map.yaml</a> with a source.</p>')
     providers = ", ".join(f"<code>{e(p)}</code>" for p in g["providers"])
     name_link = g["repository"] or f"https://www.npmjs.com/package/{g['name']}"
+    published = f" · {e(g['published'])}" if g.get("published") else ""
     return (
         f'<tr id="{a}" data-v="{e(g["verdict"])}" data-q="{e((g["name"] + " " + " ".join(g["providers"]) + " " + (g["description"] or "")).lower())}">'
-        f'<td data-l="Generator"><a href="#{a}" class="anc">#</a> <a href="{e(name_link)}"><code>{e(g["name"])}</code></a> {e(g["version"])}'
+        f'<td data-l="Generator"><a href="#{a}" class="anc">#</a> <a href="{e(name_link)}"><code>{e(g["name"])}</code></a> {e(g["version"])}{published}'
         f'<div class="sub">provider: {providers}</div></td>'
         f'<td data-l="Downloads/week" class="num">{fmt_dl(g["weekly_downloads"])}</td>'
         f'<td data-l="Prisma 8"><span class="v {e(g["verdict"])}">{LABEL[g["verdict"]]}</span>{"".join(extra)}</td>'

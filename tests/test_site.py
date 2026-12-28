@@ -46,6 +46,22 @@ class Page(unittest.TestCase):
         ids = re.findall(r'<tr id="([^"]+)"', self.html)
         self.assertEqual(len(ids), len(IDX["generators"]))
 
+    def test_generator_release_date(self):
+        for g in IDX["generators"]:
+            with self.subTest(generator=g["name"]):
+                row = p8site.row_html(g)
+                self.assertIn(
+                    f'</a> {p8site.e(g["version"])} · {p8site.e(g["published"])}'
+                    if g["published"] else f'</a> {p8site.e(g["version"])}',
+                    row,
+                )
+        g = {**IDX["generators"][0], "published": ""}
+        self.assertNotIn(f'</a> {p8site.e(g["version"])} ·', p8site.row_html(g))
+        del g["published"]
+        self.assertNotIn(f'</a> {p8site.e(g["version"])} ·', p8site.row_html(g))
+        g["published"] = "<b>date</b>"
+        self.assertIn("· &lt;b&gt;date&lt;/b&gt;", p8site.row_html(g))
+
     def test_every_source_linked(self):
         for g in IDX["generators"]:
             for u in g["use"]:

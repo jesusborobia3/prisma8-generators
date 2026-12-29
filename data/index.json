@@ -336,7 +336,14 @@
    "issue": "https://github.com/unlight/prisma-nestjs-graphql/issues/284",
    "source": "",
    "use": [],
-   "issues_prisma8": []
+   "issues_prisma8": [
+    {
+     "url": "https://github.com/unlight/prisma-nestjs-graphql/issues/284",
+     "title": "Prisma ORM 8 support (no generator blocks)",
+     "state": "open",
+     "comments": 0
+    }
+   ]
   },
   {
    "name": "@pothos/plugin-prisma-utils",
@@ -361,7 +368,14 @@
      "weekly_downloads": 642
     }
    ],
-   "issues_prisma8": []
+   "issues_prisma8": [
+    {
+     "url": "https://github.com/hayes/pothos/issues/1618",
+     "title": "Prisma next compatibility",
+     "state": "closed",
+     "comments": 14
+    }
+   ]
   },
   {
    "name": "prisma-json-schema-generator",
@@ -666,7 +680,26 @@
    "issue": "",
    "source": "",
    "use": [],
-   "issues_prisma8": []
+   "issues_prisma8": [
+    {
+     "url": "https://github.com/tsedio/tsed/issues/2927",
+     "title": "[BUG] After upgrading to Prisma 8, the Repository class does not have the Prisma object injected.",
+     "state": "closed",
+     "comments": 7
+    },
+    {
+     "url": "https://github.com/tsedio/tsed/issues/3418",
+     "title": "[BUG] tsed-prisma bin published without shebang since 8.35.0 \u2014 prisma generate fails with shell syntax errors",
+     "state": "closed",
+     "comments": 3
+    },
+    {
+     "url": "https://github.com/tsedio/tsed/issues/3448",
+     "title": "Decimal field generates broken `import { Prisma } from \"@prisma/client\"` when using a custom Prisma Client output path",
+     "state": "closed",
+     "comments": 3
+    }
+   ]
   },
   {
    "name": "prisma-generator-pothos-codegen",

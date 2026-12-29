@@ -376,7 +376,7 @@
     "prisma-docs-generator"
    ],
    "github": "pantharshit00/prisma-docs-generator",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -401,7 +401,7 @@
     "prisma-mock"
    ],
    "github": "demonsters/prisma-mock",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -436,8 +436,15 @@
     "prisma-nestjs-graphql"
    ],
    "github": "unlight/prisma-nestjs-graphql",
-   "issues_prisma8": null,
-   "issues_prisma8_urls": []
+   "issues_prisma8": 1,
+   "issues_prisma8_urls": [
+    {
+     "url": "https://github.com/unlight/prisma-nestjs-graphql/issues/284",
+     "title": "Prisma ORM 8 support (no generator blocks)",
+     "state": "open",
+     "comments": 0
+    }
+   ]
   },
   {
    "name": "@pothos/plugin-prisma-utils",
@@ -461,8 +468,15 @@
    "readme_prisma8": [],
    "bins": [],
    "github": "hayes/pothos",
-   "issues_prisma8": null,
-   "issues_prisma8_urls": []
+   "issues_prisma8": 1,
+   "issues_prisma8_urls": [
+    {
+     "url": "https://github.com/hayes/pothos/issues/1618",
+     "title": "Prisma next compatibility",
+     "state": "closed",
+     "comments": 14
+    }
+   ]
   },
   {
    "name": "prisma-json-schema-generator",
@@ -484,7 +498,7 @@
     "prisma-json-schema-generator"
    ],
    "github": "valentinpalkovic/prisma-json-schema-generator",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -530,7 +544,7 @@
     "effect-prisma-generator"
    ],
    "github": "riordanpawley/effect-prisma-generator",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -558,7 +572,7 @@
     "zod-prisma"
    ],
    "github": "CarterGrimmeisen/zod-prisma",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -586,7 +600,7 @@
     "prisma-kysely"
    ],
    "github": "valtyr/prisma-kysely",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -770,7 +784,7 @@
     "prisma-generator-nestjs-dto"
    ],
    "github": "Brakebein/prisma-generator-nestjs-dto",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -794,7 +808,7 @@
     "prismabox"
    ],
    "github": "m1212e/prismabox",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -820,7 +834,7 @@
     "prisma-generator-fake-data"
    ],
    "github": "kritikio/prisma-generator-fake-data",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -860,7 +874,7 @@
     "nexus-prisma"
    ],
    "github": "graphql-nexus/nexus-prisma",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -895,8 +909,27 @@
     "tsed-prisma-esm"
    ],
    "github": "tsedio/tsed",
-   "issues_prisma8": null,
-   "issues_prisma8_urls": []
+   "issues_prisma8": 5,
+   "issues_prisma8_urls": [
+    {
+     "url": "https://github.com/tsedio/tsed/issues/2927",
+     "title": "[BUG] After upgrading to Prisma 8, the Repository class does not have the Prisma object injected.",
+     "state": "closed",
+     "comments": 7
+    },
+    {
+     "url": "https://github.com/tsedio/tsed/issues/3418",
+     "title": "[BUG] tsed-prisma bin published without shebang since 8.35.0 \u2014 prisma generate fails with shell syntax errors",
+     "state": "closed",
+     "comments": 3
+    },
+    {
+     "url": "https://github.com/tsedio/tsed/issues/3448",
+     "title": "Decimal field generates broken `import { Prisma } from \"@prisma/client\"` when using a custom Prisma Client output path",
+     "state": "closed",
+     "comments": 3
+    }
+   ]
   },
   {
    "name": "prisma-generator-pothos-codegen",
@@ -922,7 +955,7 @@
     "prisma-generator-pothos-codegen"
    ],
    "github": "Cauen/prisma-generator-pothos-codegen",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -945,7 +978,7 @@
     "prisma-generator-zero"
    ],
    "github": "Passionfroot/prisma-generator-zero",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -972,7 +1005,7 @@
     "prisma-generator-nestjs-dto"
    ],
    "github": "vegardit/prisma-generator-nestjs-dto",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -995,7 +1028,7 @@
     "dashild-prisma-generator"
    ],
    "github": "dashild/dashild",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -1023,7 +1056,7 @@
     "next-admin-generator-prisma"
    ],
    "github": "premieroctet/next-admin",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -1094,7 +1127,7 @@
     "prisma-generator-typegraphql"
    ],
    "github": "lucasrivoiro/prisma-generator-typegraphql",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -1118,7 +1151,7 @@
     "prisma-generator-plantuml-erd"
    ],
    "github": "dbgso/prisma-generator-plantuml-erd",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -1166,7 +1199,7 @@
     "prisma-safe-delete"
    ],
    "github": "EddieRydell/prisma-safe-delete",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -1186,7 +1219,7 @@
     "prisma-appsync"
    ],
    "github": "maoosi/prisma-appsync",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -1232,7 +1265,7 @@
     "prisma-json-generator"
    ],
    "github": "svengau/prisma-json-generator",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -1580,7 +1613,7 @@
     "prisma-client-types-generator"
    ],
    "github": "codeledge/prisma-tools",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -1635,7 +1668,7 @@
     "prisma-generator-express"
    ],
    "github": "multipliedtwice/prisma-generator-express",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -1663,7 +1696,7 @@
     "zod-prisma"
    ],
    "github": "ahmafi/zod-prisma",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -1691,7 +1724,7 @@
     "prisma-types-generator"
    ],
    "github": "yanmarinich/prisma-types-generator",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -1716,7 +1749,7 @@
     "prisma-trpc-shield-generator"
    ],
    "github": "omar-dulaimi/prisma-trpc-shield-generator",
-   "issues_prisma8": null,
+   "issues_prisma8": 0,
    "issues_prisma8_urls": []
   },
   {
@@ -7860,31 +7893,6 @@
    "weekly_downloads": 7
   },
   {
-   "name": "@leomotors/prisma-nestjs-graphql",
-   "version": "18.0.0",
-   "published": "2022-12-17",
-   "description": "Generate object types, inputs, args, etc. from prisma schema file for usage with @nestjs/graphql module",
-   "repository": "https://github.com/Leomotors/prisma-nestjs-graphql",
-   "deps": [
-    "@prisma/generator-helper",
-    "await-event-emitter",
-    "filenamify",
-    "flat",
-    "get-relative-path",
-    "json5",
-    "lodash",
-    "outmatch",
-    "pluralize",
-    "pupa",
-    "ts-morph"
-   ],
-   "peers": {},
-   "deprecated": false,
-   "bin": true,
-   "kind": "generator",
-   "weekly_downloads": 7
-  },
-  {
    "name": "@madmadgroup/prisma-class-generator",
    "version": "0.2.4",
    "published": "2022-12-05",
@@ -8166,26 +8174,6 @@
    "weekly_downloads": 5
   },
   {
-   "name": "@mattrossman/prisma-zod-generator",
-   "version": "0.8.11-satisfies.1",
-   "published": "2023-05-04",
-   "description": "Prisma 2+ generator to emit Zod schemas from your Prisma schema",
-   "repository": "https://github.com/omar-dulaimi/prisma-zod-generator",
-   "deps": [
-    "@prisma/client",
-    "@prisma/generator-helper",
-    "@prisma/internals",
-    "prettier",
-    "tslib",
-    "zod"
-   ],
-   "peers": {},
-   "deprecated": false,
-   "bin": true,
-   "kind": "generator",
-   "weekly_downloads": 4
-  },
-  {
    "name": "@interc0der/zod-prisma",
    "version": "0.5.4",
    "published": "2024-01-14",
@@ -8294,6 +8282,51 @@
     "prettier",
     "tslib",
     "zod"
+   ],
+   "peers": {},
+   "deprecated": false,
+   "bin": true,
+   "kind": "generator",
+   "weekly_downloads": 0
+  },
+  {
+   "name": "@mattrossman/prisma-zod-generator",
+   "version": "0.8.11-satisfies.1",
+   "published": "2023-05-04",
+   "description": "Prisma 2+ generator to emit Zod schemas from your Prisma schema",
+   "repository": "https://github.com/omar-dulaimi/prisma-zod-generator",
+   "deps": [
+    "@prisma/client",
+    "@prisma/generator-helper",
+    "@prisma/internals",
+    "prettier",
+    "tslib",
+    "zod"
+   ],
+   "peers": {},
+   "deprecated": false,
+   "bin": true,
+   "kind": "generator",
+   "weekly_downloads": 0
+  },
+  {
+   "name": "@leomotors/prisma-nestjs-graphql",
+   "version": "18.0.0",
+   "published": "2022-12-17",
+   "description": "Generate object types, inputs, args, etc. from prisma schema file for usage with @nestjs/graphql module",
+   "repository": "https://github.com/Leomotors/prisma-nestjs-graphql",
+   "deps": [
+    "@prisma/generator-helper",
+    "await-event-emitter",
+    "filenamify",
+    "flat",
+    "get-relative-path",
+    "json5",
+    "lodash",
+    "outmatch",
+    "pluralize",
+    "pupa",
+    "ts-morph"
    ],
    "peers": {},
    "deprecated": false,

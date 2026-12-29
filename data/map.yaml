@@ -240,3 +240,11 @@ generators:
     note: "Last release in May 2024, for the old ElectricSQL client."
   "@genseki/prisma-generator":
     verdict: none
+  prisma-generator-express:
+    verdict: none
+    note: "Still a Prisma generator. Its README and peer dependencies name no Prisma 8 path."
+    source: https://www.npmjs.com/package/prisma-generator-express
+  "@chrisrydahl/prisma-code-generator":
+    verdict: none
+    note: "Peer dependency is prisma ^3 and there has been no release since 2023."
+    source: https://www.npmjs.com/package/@chrisrydahl/prisma-code-generator

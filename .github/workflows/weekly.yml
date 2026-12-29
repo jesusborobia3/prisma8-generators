@@ -57,3 +57,13 @@ jobs:
           [ -s "$f" ] || { echo "no new packages"; exit 0; }
           gh issue create --title "New Prisma 8 packages on npm ($(date -u +%F))" --label map --body-file "$f" \
             || gh issue create --title "New Prisma 8 packages on npm ($(date -u +%F))" --body-file "$f"
+      - name: Open an issue for generators nobody has checked yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f="$RUNNER_TEMP/unchecked.md"
+          jq -r '.generators[] | select(.verdict == "unchecked") | "- [`\(.name)`](https://www.npmjs.com/package/\(.name))"' data/index.json > "$f"
+          [ -s "$f" ] || { echo "nothing to check"; exit 0; }
+          title="Generators waiting for a check"
+          n=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$n" ]; then gh issue edit "$n" --body-file "$f"; else gh issue create --title "$title" --body-file "$f"; fi

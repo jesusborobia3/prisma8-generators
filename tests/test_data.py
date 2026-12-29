@@ -60,10 +60,13 @@ class MapAndIndex(unittest.TestCase):
         for n in self.mp["generators"]:
             self.assertIn(n, names)
 
-    def test_top30_all_checked(self):
-        idx = build(self.gens, self.ext, self.mp)
-        top = idx["generators"][:30]
-        self.assertEqual([g["name"] for g in top if g["verdict"] == "unchecked"], [])
+    def test_new_generator_is_unchecked_not_an_error(self):
+        """The weekly job must keep publishing when npm brings a generator nobody has reviewed yet."""
+        new = {**self.gens["packages"][0], "name": "brand-new-generator"}
+        idx = build({**self.gens, "packages": [new]}, self.ext, self.mp)
+        row = idx["generators"][0]
+        self.assertEqual((row["verdict"], row["use"], row["note"]), ("unchecked", [], ""))
+        self.assertEqual(idx["counts"]["unchecked"], 1)
 
     def test_index_on_disk_matches_build(self):
         idx = build(self.gens, self.ext, self.mp)
@@ -82,10 +85,6 @@ class Piece3(unittest.TestCase):
         self.mp = yaml.safe_load((ROOT / "data" / "map.yaml").read_text())
         self.idx = json.loads((ROOT / "data" / "index.json").read_text())
 
-    def test_no_unchecked_in_index(self):
-        self.assertEqual(self.idx["counts"]["unchecked"], 0)
-        self.assertEqual([g["name"] for g in self.idx["generators"] if g["verdict"] == "unchecked"], [])
-
     def test_prisma7_window(self):
         p7 = self.idx["prisma7"]
         self.assertEqual(p7["until"], "2028-06-22")
@@ -98,6 +97,9 @@ class Piece3(unittest.TestCase):
         self.assertTrue(any(x.startswith("prisma7:") for x in errs))
 
     def test_entry_source_reaches_index(self):
-        row = next(g for g in self.idx["generators"] if g["name"] == "@quinnjr/nestjs-prisma-graphql")
+        gens = {"date": "2027-01-06", "packages": [
+            {"name": "@quinnjr/nestjs-prisma-graphql", "version": "1.0.0", "published": "",
+             "weekly_downloads": 1, "description": ""}]}
+        row = build(gens, {"packages": []}, self.mp)["generators"][0]
         self.assertEqual(row["verdict"], "none")
         self.assertIn("quinnjr/nestjs-prisma-graphql", row["source"])

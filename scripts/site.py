@@ -145,7 +145,8 @@ def page(idx, events):
 <p>Packages on npm named <code>@prisma/orm-extension-*</code> or <code>prisma-orm-extension-*</code>, or with a peer on <code>@prisma/orm-framework</code>. Being listed here doesn't mean they replace anything.</p>
 <table><thead><tr><th>Package</th><th class="num">Downloads/week</th><th>What it does</th></tr></thead><tbody>{exts}</tbody></table>
 <p class="sub">Not affiliated with Prisma. Wrong or missing? <a href="{REPO}/blob/main/data/map.yaml">Edit map.yaml</a> with a link to the source. MIT licence.</p>
-<script>{JS}</script></body></html>
+<script>{JS}</script><script data-goatcounter="https://jesusbs14.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
 """
 
 
